@@ -1,0 +1,25 @@
+Step-by-step summary:
+
+Step 1:
+Connects to the remote computer and deletes files older than 14 days from C:\Windows\System32\GroupPolicy\Machine folder.
+
+Step 2:
+Triggers the Software Update Scan Cycle on the remote computer to check for available updates.
+
+Step 3:
+Triggers the Software Updates Deployment Evaluation Cycle to evaluate and apply updates.
+
+Step 4:
+Stops and disables the Windows Update service (wuauserv), then attempts to delete the SoftwareDistribution folder, retrying up to 10 times if needed.
+
+Step 5:
+Re-enables and starts the Windows Update service to resume normal update operations.
+
+Step 6:
+Checks and displays the current status of the Windows Update service.
+
+Step 7:
+Calculates and displays the system uptime (how long the computer has been running since last reboot).
+
+Step 8:
+Closes the remote PowerShell session to clean up.
