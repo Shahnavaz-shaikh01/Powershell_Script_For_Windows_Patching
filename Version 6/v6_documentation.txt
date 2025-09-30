@@ -1,0 +1,136 @@
+# 💻 Network Update Automation Script
+
+## 📂 Project Overview
+
+This PowerShell script automates remote maintenance tasks across multiple Windows hosts. It reads hostnames from an Excel file, checks their availability, performs a defined set of update-related actions remotely, and logs the outcome. Ideal for IT admins managing patch cycles, configuration compliance, or routine cleanup.
+
+---
+
+## 📌 Features
+
+- ✅ Reads hostnames from an Excel file (`Hostnames.xlsx`)
+- 📶 Pings each host and logs online/offline status
+- 🔄 Performs remote maintenance tasks on online machines
+  - Cleans old GroupPolicy files
+  - Triggers SCCM update cycles
+  - Deletes the `SoftwareDistribution` folder (with retries)
+  - Manages and restarts the Windows Update service
+  - Logs system uptime
+- 🧾 Saves real-time logs per host in structured files
+- 📊 Generates summary output in CSV and text log formats
+- 📁 Creates output folders named by date: `Script_Output_YYYY-MM-DD`
+- 💥 Robust error handling and clean Excel COM object management
+
+---
+
+## 📁 File Structure
+
+```
+C:\Temp\WPF\
+│
+├── Hostnames.xlsx               # Input file with list of hostnames
+├── Ping_Results_YYYY-MM-DD.csv # Ping results (hostname, status, uptime)
+├── NetworkUpdateLog_YYYY-MM-DD.txt  # Master execution log
+├── Script_Output_YYYY-MM-DD\
+│   ├── server1_status_Online.txt
+│   ├── server2_status_Offline.txt
+│   └── ...
+```
+
+---
+
+## 🛠️ Requirements
+
+- PowerShell 5.1 or later
+- Permissions to run remote PowerShell sessions
+- SCCM agent installed on target machines
+- Excel installed (for COM automation)
+- Network access to all listed hosts
+- Windows Remoting (WinRM) enabled on target machines
+
+---
+
+## 🔍 Script Breakdown
+
+### Step 1: Load Hostnames
+- Reads from the first worksheet and first column of `Hostnames.xlsx`
+
+### Step 2: Ping Hosts
+- Uses `Test-Connection` to check availability
+- Logs result as `Online` or `Offline`
+- Skips remote execution for offline hosts
+
+### Step 3: Remote Maintenance Tasks (Online Hosts)
+- Establishes a remote session using `New-PSSession`
+- Executes a script block:
+  - Cleans GroupPolicy files older than 14 days
+  - Triggers SCCM Scan and Deployment Evaluation Cycles
+  - Attempts to delete `SoftwareDistribution` folder (with retries)
+  - Stops and restarts `wuauserv` service
+  - Logs system uptime
+
+### Step 4: Logging
+- Logs each step using `Write-Host` and `Out-File -Append`
+- Creates one log file per host with structured output
+- Stores summary CSV with status and uptime
+
+---
+
+## 📈 Output Example (`Ping_Results_YYYY-MM-DD.csv`)
+
+| Hostname     | Status  | Uptime                    |
+|--------------|---------|---------------------------|
+| server01     | Online  | 2 days, 5 hours, 14 mins  |
+| server02     | Offline | NA                        |
+
+---
+
+## 🧪 Sample Entry in `Hostnames.xlsx`
+
+```
+| Hostname   |
+|------------|
+| server01   |
+| server02   |
+| server03   |
+```
+
+> ⚠️ Make sure Excel file does not contain empty rows between hostnames.
+
+---
+
+## 🚀 How to Use
+
+1. Place `Hostnames.xlsx` in `C:\Temp\WPF\`
+2. Run the script with admin privileges:
+   ```powershell
+   .\NetworkUpdateAutomation.ps1
+   ```
+3. Check:
+   - `Ping_Results_YYYY-MM-DD.csv` for status summary
+   - `NetworkUpdateLog_YYYY-MM-DD.txt` for master log
+   - `Script_Output_YYYY-MM-DD\` for per-host logs
+
+---
+
+## 🧰 Troubleshooting
+
+| Issue                              | Solution                                                  |
+|-----------------------------------|-----------------------------------------------------------|
+| Remote session fails              | Ensure WinRM is enabled and the firewall allows traffic   |
+| Excel file not found or loaded    | Check path and ensure Excel is installed on the machine   |
+| Access denied during folder delete| Run the script as administrator                           |
+| Missing SCCM/WMI class            | Verify SCCM client is installed on target machines        |
+
+---
+
+## 🧑‍💻 Author
+
+**Shahnavaz Shaikh**  
+Updated and structured with enhancements by ChatGPT (2025-09)
+
+---
+
+## 📝 License
+
+This script is provided "as is" without warranty. Use it at your own risk in production environments.
