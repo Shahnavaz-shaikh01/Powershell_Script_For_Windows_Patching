@@ -1,6 +1,11 @@
 # ==========================================================
-# WindowsPatchAutomation.ps1
-# Enterprise Production v2.5 (PS 5.1 Safe) - No Conflicts
+# Script Name: WindowsPatchAutomation.ps1 
+# Description: This script performs maintenance tasks on a remote computer,
+#              checks update statuses, and triggers restart notification.
+# Version: 4.2 
+
+# Created on: Sat 08/30/2025
+# Author: Shahnavaz Shaikh
 # ==========================================================
 
 Clear-Host
