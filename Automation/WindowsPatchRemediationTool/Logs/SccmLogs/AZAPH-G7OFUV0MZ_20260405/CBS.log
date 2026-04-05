@@ -1,0 +1,349 @@
+﻿2026-04-04 21:10:29, Info                  CBS    TI: --- Initializing Trusted Installer ---
+2026-04-04 21:10:29, Info                  CBS    TI: Last boot time: 2025-12-18 10:58:39.615
+2026-04-04 21:10:29, Info                  CBS    TrustedInstaller terminated with pending operations.
+2026-04-04 21:10:29, Info                  CBS    Starting TrustedInstaller initialization.
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:4
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:5
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-04 21:10:29, Info                  CBS    Ending TrustedInstaller initialization.
+2026-04-04 21:10:29, Info                  CBS    Starting the TrustedInstaller main loop.
+2026-04-04 21:10:29, Info                  CBS    TrustedInstaller service starts successfully.
+2026-04-04 21:10:29, Info                  CBS    Winlogon: Registering for CreateSession notifications
+2026-04-04 21:10:29, Info                  CBS    Winlogon: Loading SysNotify DLL
+2026-04-04 21:10:29, Info                  CBS    Winlogon: Starting notify server 
+2026-04-04 21:10:29, Info                  CBS    TI: started and RebootPending volatile key indicates that a reboot is pending, skip startup processing.
+2026-04-04 21:10:29, Info                  CBS    TI: Startup Processing completes, release startup processing lock.
+2026-04-04 21:10:29, Info                  CBS    Starting TiWorker initialization.
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: TiWorkerClassFactory, level: 30, total lock:2
+2026-04-04 21:10:29, Info                  CBS    Ending TiWorker initialization.
+2026-04-04 21:10:29, Info                  CBS    Starting the TiWorker main loop.
+2026-04-04 21:10:29, Info                  CBS    TiWorker starts successfully.
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: CCbsWorker, level: 5, total lock:3
+2026-04-04 21:10:29, Info                  CBS    Universal Time is: 2026-04-05 02:10:29.492
+2026-04-04 21:10:29, Info                  CBS    Loaded Servicing Stack v10.0.22621.6265 with Core: C:\windows\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.22621.6265_none_e96056c042cc2197\cbscore.dll
+2026-04-04 21:10:29, Info                  CBS    Build: 22621.1.amd64fre.ni_release.220506-1250
+2026-04-04 21:10:29, Info                  CSI    00000001@2026/4/5:02:10:29.503 WcpInitialize: wcp.dll version 10.0.22621.6265 (WinBuild.160101.0800)
+2026-04-04 21:10:29, Info                  CBS    TurboContainer load Successful
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: CCbsSessionManager, level: 11, total lock:9
+2026-04-04 21:10:29, Info                  CBS    Lock: New lock added: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-04 21:10:29, Info                  CBS    Sending scavenge starvation report after 104 days
+2026-04-04 21:10:29, Info                  CBS    Virtual Edition: Microsoft-Windows-EnterpriseEdition will be mapped to: Microsoft-Windows-ProfessionalEdition
+2026-04-04 21:10:29, Info                  CBS    Session: 31245473_1612631343 initialized by client WinMgmt, external staging directory: (null)
+2026-04-04 21:10:29, Info                  CBS    Package Format: PSFX
+2026-04-04 21:10:29, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:10:30, Info                  CBS    Package Format: PSFX
+2026-04-04 21:10:30, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:10:30, Info                  CBS    Appl:LCU package and revision compare set to explicit
+2026-04-04 21:10:30, Info                  CBS    Package Format: PSFX
+2026-04-04 21:10:30, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:10:30, Info                  CBS    Package: Package_for_ServicingStack_6642~31bf3856ad364e35~amd64~~22621.6642.1.7 does not have an install time property yet, ignoring any errors above and continuing.
+2026-04-04 21:10:30, Info                  CBS    Package does not have any install properties yet, ignoring any errors above and continuing.
+2026-04-04 21:10:30, Info                  CBS    Session: 31245473_1612631343 finalized. Reboot required: no [HRESULT = 0x00000000 - S_OK]
+2026-04-04 21:10:34, Info                  CBS    Virtual Edition: Microsoft-Windows-EnterpriseEdition will be mapped to: Microsoft-Windows-ProfessionalEdition
+2026-04-04 21:10:34, Info                  CBS    Session: 31245473_1662959669 initialized by client WinMgmt, external staging directory: (null)
+2026-04-04 21:10:34, Info                  CBS    Enumerating Foundation package: Microsoft-Windows-Foundation-Package~31bf3856ad364e35~amd64~~10.0.22621.1, this could be slow
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-NetFx4-WCF-US-OC-Package~31bf3856ad364e35~amd64~~10.0.22621.1, Remote Parent: NetFx4-AdvSrvs, Intended State: Installed
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-NetFx4-WCF-US-OC-Package~31bf3856ad364e35~amd64~~10.0.22621.1, Update: WCF-Services45, Applicable: Applicable, Disposition: Installed
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServerRole, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-WebServer, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServer, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-CommonHttpFeatures, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServer, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-ApplicationDevelopment, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServer, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-Security, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServer, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-HealthAndDiagnostics, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServer, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-Performance, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServerRole, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-WebServerManagementTools, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Local Parent: IIS-WebServerManagementTools, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-Package~31bf3856ad364e35~amd64~~10.0.22621.6060, Update: IIS-IIS6ManagementCompatibility, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Windows-IIS-WebServer-AddOn-Package~31bf3856ad364e35~amd64~~10.0.22621.5697, Remote Parent: IIS-WebServerRole, Intended State: Staged
+2026-04-04 21:10:34, Info                  CBS    Appl: Package: Microsoft-Windows-IIS-WebServer-AddOn-Package~31bf3856ad364e35~amd64~~10.0.22621.5697, Update: IIS-FTPServer, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:35, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Hyper-V-ClientEdition-Package~31bf3856ad364e35~amd64~~10.0.22621.6491, Local Parent: Microsoft-Hyper-V-All, Intended State: Staged
+2026-04-04 21:10:35, Info                  CBS    Appl: Package: Microsoft-Hyper-V-ClientEdition-Package~31bf3856ad364e35~amd64~~10.0.22621.6491, Update: Microsoft-Hyper-V, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:10:35, Info                  CBS    Appl: DetectUpdate, Package: Microsoft-Hyper-V-ClientEdition-Package~31bf3856ad364e35~amd64~~10.0.22621.6491, Local Parent: Microsoft-Hyper-V-All, Intended State: Staged
+2026-04-04 21:10:35, Info                  CBS    Appl: Package: Microsoft-Hyper-V-ClientEdition-Package~31bf3856ad364e35~amd64~~10.0.22621.6491, Update: Microsoft-Hyper-V-Tools-All, Applicable: NeedsParent, Disposition: Staged
+2026-04-04 21:12:36, Info                  CBS    Trusted Installer successfully registered to be restarted for pre-shutdown.
+2026-04-04 21:12:36, Info                  CBS    Trusted Installer is shutting down because: SHUTDOWN_REASON_AUTOSTOP
+2026-04-04 21:12:36, Info                  CBS    TiWorker signaled for shutdown, going to exit.
+2026-04-04 21:12:36, Info                  CBS    Deleting the contents of directory: \\?\C:\windows\CbsTemp
+2026-04-04 21:12:36, Info                  CBS    Deletion of: \\?\C:\windows\CbsTemp successful
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-04 21:12:36, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:12:36, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:12:36, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:12:36, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:12:36, Info                  CBS    Lock: Lock removed: TiWorkerClassFactory, level: 30, total lock:3
+2026-04-04 21:12:36, Info                  CBS    Lock: Lock removed: CCbsWorker, level: 5, total lock:2
+2026-04-04 21:12:36, Info                  CBS    Ending the TiWorker main loop.
+2026-04-04 21:12:36, Info                  CBS    Starting TiWorker finalization.
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-04 21:12:36, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:12:36, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:12:36, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:12:36, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: ComponentAnalyzerFinalize
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: PackageTrackerFinalize
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CoreResourcesUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: SessionManagerFinalize
+2026-04-04 21:12:36, Info                  CBS    Lock: Lock removed: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-04 21:12:36, Info                  CBS    Lock: Lock removed: CCbsSessionManager, level: 11, total lock:9
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CapabilityManagerFinalize
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: PublicObjectMonitorFinalize
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: Enter vCoreInitializeLock
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: WcpUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: DrupUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CfgMgr32Unload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: DpxUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: SrUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: TurboStackUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: TurboContainerUnload
+2026-04-04 21:12:36, Info                  CBS    TurboContainer unload Successful
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CbsEsdUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CbsOneSettingsFinalize
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: CbsEventUnregister
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: AppContainerUnload
+2026-04-04 21:12:36, Info                  CBS    CbsCoreFinalize: WdsUnload, logging from cbscore will end.
+2026-04-04 21:12:36, Info                  CBS    Ending TiWorker finalization.
+2026-04-04 21:12:36, Info                  CBS    Ending the TrustedInstaller main loop.
+2026-04-04 21:12:36, Info                  CBS    Starting TrustedInstaller finalization.
+2026-04-04 21:12:36, Info                  CBS    Winlogon: Simplifying Winlogon CreateSession notifications
+2026-04-04 21:12:36, Info                  CBS    Winlogon: Stopping notify server
+2026-04-04 21:12:36, Info                  CBS    Winlogon: Unloading SysNotify DLL
+2026-04-04 21:12:36, Info                  CBS    Lock: Lock removed: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-04 21:12:36, Info                  CBS    Ending TrustedInstaller finalization.
+2026-04-04 21:13:30, Info                  CBS    TI: --- Initializing Trusted Installer ---
+2026-04-04 21:13:30, Info                  CBS    TI: Last boot time: 2025-12-18 10:58:39.615
+2026-04-04 21:13:30, Info                  CBS    TrustedInstaller terminated with pending operations.
+2026-04-04 21:13:30, Info                  CBS    Starting TrustedInstaller initialization.
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:4
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:5
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-04 21:13:30, Info                  CBS    Ending TrustedInstaller initialization.
+2026-04-04 21:13:30, Info                  CBS    Starting the TrustedInstaller main loop.
+2026-04-04 21:13:30, Info                  CBS    TrustedInstaller service starts successfully.
+2026-04-04 21:13:30, Info                  CBS    Winlogon: Registering for CreateSession notifications
+2026-04-04 21:13:30, Info                  CBS    Winlogon: Loading SysNotify DLL
+2026-04-04 21:13:30, Info                  CBS    Winlogon: Starting notify server 
+2026-04-04 21:13:30, Info                  CBS    TI: started and RebootPending volatile key indicates that a reboot is pending, skip startup processing.
+2026-04-04 21:13:30, Info                  CBS    TI: Startup Processing completes, release startup processing lock.
+2026-04-04 21:13:30, Info                  CBS    Starting TiWorker initialization.
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: TiWorkerClassFactory, level: 30, total lock:2
+2026-04-04 21:13:30, Info                  CBS    Ending TiWorker initialization.
+2026-04-04 21:13:30, Info                  CBS    Starting the TiWorker main loop.
+2026-04-04 21:13:30, Info                  CBS    TiWorker starts successfully.
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: CCbsWorker, level: 5, total lock:3
+2026-04-04 21:13:30, Info                  CBS    Universal Time is: 2026-04-05 02:13:30.418
+2026-04-04 21:13:30, Info                  CBS    Loaded Servicing Stack v10.0.22621.6265 with Core: C:\windows\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.22621.6265_none_e96056c042cc2197\cbscore.dll
+2026-04-04 21:13:30, Info                  CBS    Build: 22621.1.amd64fre.ni_release.220506-1250
+2026-04-04 21:13:30, Info                  CSI    00000001@2026/4/5:02:13:30.422 WcpInitialize: wcp.dll version 10.0.22621.6265 (WinBuild.160101.0800)
+2026-04-04 21:13:30, Info                  CBS    TurboContainer load Successful
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: CCbsSessionManager, level: 11, total lock:9
+2026-04-04 21:13:30, Info                  CBS    Lock: New lock added: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-04 21:13:30, Info                  CBS    Virtual Edition: Microsoft-Windows-EnterpriseEdition will be mapped to: Microsoft-Windows-ProfessionalEdition
+2026-04-04 21:13:30, Info                  CBS    Session: 31245473_3421895450 initialized by client WinMgmt, external staging directory: (null)
+2026-04-04 21:13:30, Info                  CBS    Package Format: PSFX
+2026-04-04 21:13:30, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:13:31, Info                  CBS    Package Format: PSFX
+2026-04-04 21:13:31, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:13:31, Info                  CBS    Appl:LCU package and revision compare set to explicit
+2026-04-04 21:13:31, Info                  CBS    Package Format: PSFX
+2026-04-04 21:13:31, Info                  CBS    Delta Format: ForwardOnly
+2026-04-04 21:13:31, Info                  CBS    Package: Package_for_ServicingStack_6642~31bf3856ad364e35~amd64~~22621.6642.1.7 does not have an install time property yet, ignoring any errors above and continuing.
+2026-04-04 21:13:31, Info                  CBS    Package does not have any install properties yet, ignoring any errors above and continuing.
+2026-04-04 21:13:31, Info                  CBS    Session: 31245473_3421895450 finalized. Reboot required: no [HRESULT = 0x00000000 - S_OK]
+2026-04-04 21:15:32, Info                  CBS    Trusted Installer successfully registered to be restarted for pre-shutdown.
+2026-04-04 21:15:32, Info                  CBS    Trusted Installer is shutting down because: SHUTDOWN_REASON_AUTOSTOP
+2026-04-04 21:15:32, Info                  CBS    TiWorker signaled for shutdown, going to exit.
+2026-04-04 21:15:32, Info                  CBS    Deleting the contents of directory: \\?\C:\windows\CbsTemp
+2026-04-04 21:15:32, Info                  CBS    Deletion of: \\?\C:\windows\CbsTemp successful
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-04 21:15:32, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:15:32, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:15:32, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:15:32, Info                  CBS    Execution Engine Finalize
+2026-04-04 21:15:32, Info                  CBS    Lock: Lock removed: TiWorkerClassFactory, level: 30, total lock:3
+2026-04-04 21:15:32, Info                  CBS    Lock: Lock removed: CCbsWorker, level: 5, total lock:2
+2026-04-04 21:15:32, Info                  CBS    Ending the TiWorker main loop.
+2026-04-04 21:15:32, Info                  CBS    Starting TiWorker finalization.
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-04 21:15:32, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:15:32, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:15:32, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:15:32, Info                  CBS    CBS Engine already deactivated
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: ComponentAnalyzerFinalize
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: PackageTrackerFinalize
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CoreResourcesUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: SessionManagerFinalize
+2026-04-04 21:15:32, Info                  CBS    Lock: Lock removed: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-04 21:15:32, Info                  CBS    Lock: Lock removed: CCbsSessionManager, level: 11, total lock:9
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CapabilityManagerFinalize
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: PublicObjectMonitorFinalize
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: Enter vCoreInitializeLock
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: WcpUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: DrupUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CfgMgr32Unload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: DpxUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: SrUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: TurboStackUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: TurboContainerUnload
+2026-04-04 21:15:32, Info                  CBS    TurboContainer unload Successful
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CbsEsdUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CbsOneSettingsFinalize
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: CbsEventUnregister
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: AppContainerUnload
+2026-04-04 21:15:32, Info                  CBS    CbsCoreFinalize: WdsUnload, logging from cbscore will end.
+2026-04-04 21:15:32, Info                  CBS    Ending TiWorker finalization.
+2026-04-04 21:15:32, Info                  CBS    Ending the TrustedInstaller main loop.
+2026-04-04 21:15:32, Info                  CBS    Starting TrustedInstaller finalization.
+2026-04-04 21:15:32, Info                  CBS    Winlogon: Simplifying Winlogon CreateSession notifications
+2026-04-04 21:15:32, Info                  CBS    Winlogon: Stopping notify server
+2026-04-04 21:15:32, Info                  CBS    Winlogon: Unloading SysNotify DLL
+2026-04-04 21:15:32, Info                  CBS    Lock: Lock removed: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-04 21:15:32, Info                  CBS    Ending TrustedInstaller finalization.
+2026-04-05 00:14:34, Info                  CBS    TI: --- Initializing Trusted Installer ---
+2026-04-05 00:14:34, Info                  CBS    TI: Last boot time: 2025-12-18 10:58:39.615
+2026-04-05 00:14:34, Info                  CBS    TrustedInstaller terminated with pending operations.
+2026-04-05 00:14:34, Info                  CBS    Starting TrustedInstaller initialization.
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:4
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: CCbsPublicSessionClassFactory, level: 30, total lock:5
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-05 00:14:34, Info                  CBS    Ending TrustedInstaller initialization.
+2026-04-05 00:14:34, Info                  CBS    Starting the TrustedInstaller main loop.
+2026-04-05 00:14:34, Info                  CBS    TrustedInstaller service starts successfully.
+2026-04-05 00:14:34, Info                  CBS    Winlogon: Registering for CreateSession notifications
+2026-04-05 00:14:34, Info                  CBS    Winlogon: Loading SysNotify DLL
+2026-04-05 00:14:34, Info                  CBS    Winlogon: Starting notify server 
+2026-04-05 00:14:34, Info                  CBS    TI: started and RebootPending volatile key indicates that a reboot is pending, skip startup processing.
+2026-04-05 00:14:34, Info                  CBS    TI: Startup Processing completes, release startup processing lock.
+2026-04-05 00:14:34, Info                  CBS    Starting TiWorker initialization.
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: TiWorkerClassFactory, level: 30, total lock:2
+2026-04-05 00:14:34, Info                  CBS    Ending TiWorker initialization.
+2026-04-05 00:14:34, Info                  CBS    Starting the TiWorker main loop.
+2026-04-05 00:14:34, Info                  CBS    TiWorker starts successfully.
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: CCbsWorker, level: 5, total lock:3
+2026-04-05 00:14:34, Info                  CBS    Universal Time is: 2026-04-05 05:14:34.965
+2026-04-05 00:14:34, Info                  CBS    Loaded Servicing Stack v10.0.22621.6265 with Core: C:\windows\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.22621.6265_none_e96056c042cc2197\cbscore.dll
+2026-04-05 00:14:34, Info                  CBS    Build: 22621.1.amd64fre.ni_release.220506-1250
+2026-04-05 00:14:34, Info                  CSI    00000001@2026/4/5:05:14:34.969 WcpInitialize: wcp.dll version 10.0.22621.6265 (WinBuild.160101.0800)
+2026-04-05 00:14:34, Info                  CBS    TurboContainer load Successful
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: CCbsSessionManager, level: 11, total lock:9
+2026-04-05 00:14:34, Info                  CBS    Lock: New lock added: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-05 00:14:35, Info                  CBS    Offline image is read-only
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: SOFTWARE, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SOFTWARE' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\SOFTWARE'.
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: SYSTEM, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SYSTEM' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\SYSTEM'.
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: SECURITY, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SECURITY' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\SECURITY'.
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: SAM, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SAM' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\SAM'.
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: COMPONENTS, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/COMPONENTS' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\COMPONENTS'.
+2026-04-05 00:14:35, Info                  CBS    Loading offline registry hive: DRIVERS, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/DRIVERS' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\DRIVERS'.
+2026-04-05 00:14:36, Info                  CBS    Loading offline registry hive: DEFAULT, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/DEFAULT' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\System32\config\DEFAULT'.
+2026-04-05 00:14:36, Info                  CBS    Loading offline registry hive: ntuser.dat, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/Users/Default/ntuser.dat' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\Users\Default\ntuser.dat'.
+2026-04-05 00:14:36, Info                  CBS    Loading offline registry hive: schema.dat, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/system32/smi/store/Machine/schema.dat' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy26\windows\system32\smi\store\Machine\schema.dat'.
+2026-04-05 00:14:36, Info                  CSI    00000002 CSI Store 1535738110704 initialized
+2026-04-05 00:14:36, Info                  CBS    Build: 22621.1.amd64fre.ni_release.220506-1250
+2026-04-05 00:14:36, Info                  CBS    Virtual Edition: Microsoft-Windows-EnterpriseEdition will be mapped to: Microsoft-Windows-ProfessionalEdition
+2026-04-05 00:14:36, Info                  CBS    Session: 81000_702606767 initialized by client SPP, external staging directory: (null)
+2026-04-05 00:14:36, Info                  CBS    Package Format: PSFX
+2026-04-05 00:14:36, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:14:36, Info                  CBS    Package Format: PSFX
+2026-04-05 00:14:36, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:14:36, Info                  CBS    Appl:LCU package and revision compare set to explicit
+2026-04-05 00:14:36, Info                  CBS    Package Format: PSFX
+2026-04-05 00:14:36, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SOFTWARE
+2026-04-05 00:14:36, Info                  CBS    Failed to unload offline registry: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SOFTWARE, the client may still need it open. [HRESULT = 0x80070005 - E_ACCESSDENIED]
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SYSTEM
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SECURITY
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/SAM
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/COMPONENTS
+2026-04-05 00:14:36, Info                  CBS    Failed to unload offline registry: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/COMPONENTS, the client may still need it open. [HRESULT = 0x80070005 - E_ACCESSDENIED]
+2026-04-05 00:14:36, Info                  CBS    Force unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/DRIVERS
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/System32/config/DEFAULT
+2026-04-05 00:14:36, Info                  CBS    Force unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/Users/Default/ntuser.dat
+2026-04-05 00:14:36, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy26/windows/system32/smi/store/Machine/schema.dat
+2026-04-05 00:14:36, Info                  CSI    00000003 Direct SIL provider: Number of files opened: 4.
+2026-04-05 00:15:10, Info                  CBS    Offline image is read-only
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: SOFTWARE, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SOFTWARE' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\SOFTWARE'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: SYSTEM, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SYSTEM' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\SYSTEM'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: SECURITY, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SECURITY' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\SECURITY'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: SAM, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SAM' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\SAM'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: COMPONENTS, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/COMPONENTS' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\COMPONENTS'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: DRIVERS, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/DRIVERS' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\DRIVERS'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: DEFAULT, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/DEFAULT' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\System32\config\DEFAULT'.
+2026-04-05 00:15:10, Info                  CBS    Loading offline registry hive: ntuser.dat, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/Users/Default/ntuser.dat' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\Users\Default\ntuser.dat'.
+2026-04-05 00:15:11, Info                  CBS    Loading offline registry hive: schema.dat, into registry key '{bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/system32/smi/store/Machine/schema.dat' from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy25\windows\system32\smi\store\Machine\schema.dat'.
+2026-04-05 00:15:11, Info                  CSI    00000004 CSI Store 1535747525904 initialized
+2026-04-05 00:15:11, Info                  CBS    Build: 22621.1.amd64fre.ni_release.220506-1250
+2026-04-05 00:15:11, Info                  CBS    Virtual Edition: Microsoft-Windows-EnterpriseEdition will be mapped to: Microsoft-Windows-ProfessionalEdition
+2026-04-05 00:15:11, Info                  CBS    Session: 81000_702641986 initialized by client SPP, external staging directory: (null)
+2026-04-05 00:15:11, Info                  CBS    Package Format: PSFX
+2026-04-05 00:15:11, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:15:11, Info                  CBS    Package Format: PSFX
+2026-04-05 00:15:11, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:15:12, Info                  CBS    Appl:LCU package and revision compare set to explicit
+2026-04-05 00:15:12, Info                  CBS    Package Format: PSFX
+2026-04-05 00:15:12, Info                  CBS    Delta Format: ForwardOnly
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SOFTWARE
+2026-04-05 00:15:12, Info                  CBS    Failed to unload offline registry: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SOFTWARE, the client may still need it open. [HRESULT = 0x80070005 - E_ACCESSDENIED]
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SYSTEM
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SECURITY
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/SAM
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/COMPONENTS
+2026-04-05 00:15:12, Info                  CBS    Failed to unload offline registry: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/COMPONENTS, the client may still need it open. [HRESULT = 0x80070005 - E_ACCESSDENIED]
+2026-04-05 00:15:12, Info                  CBS    Force unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/DRIVERS
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/System32/config/DEFAULT
+2026-04-05 00:15:12, Info                  CBS    Force unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/Users/Default/ntuser.dat
+2026-04-05 00:15:12, Info                  CBS    Unloading offline registry hive: {bf1a281b-ad7b-4476-ac95-f47682990ce7}GLOBALROOT/Device/HarddiskVolumeShadowCopy25/windows/system32/smi/store/Machine/schema.dat
+2026-04-05 00:15:12, Info                  CSI    00000005 Direct SIL provider: Number of files opened: 4.
+2026-04-05 00:17:13, Info                  CBS    Trusted Installer successfully registered to be restarted for pre-shutdown.
+2026-04-05 00:17:13, Info                  CBS    Trusted Installer is shutting down because: SHUTDOWN_REASON_AUTOSTOP
+2026-04-05 00:17:13, Info                  CBS    TiWorker signaled for shutdown, going to exit.
+2026-04-05 00:17:13, Info                  CBS    Deleting the contents of directory: \\?\C:\windows\CbsTemp
+2026-04-05 00:17:13, Info                  CBS    Deletion of: \\?\C:\windows\CbsTemp successful
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-05 00:17:13, Info                  CBS    Execution Engine Finalize
+2026-04-05 00:17:13, Info                  CBS    Execution Engine Finalize
+2026-04-05 00:17:13, Info                  CBS    Execution Engine Finalize
+2026-04-05 00:17:13, Info                  CBS    Execution Engine Finalize
+2026-04-05 00:17:13, Info                  CBS    Lock: Lock removed: TiWorkerClassFactory, level: 30, total lock:3
+2026-04-05 00:17:13, Info                  CBS    Lock: Lock removed: CCbsWorker, level: 5, total lock:2
+2026-04-05 00:17:13, Info                  CBS    Ending the TiWorker main loop.
+2026-04-05 00:17:13, Info                  CBS    Starting TiWorker finalization.
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: ExecutionEngineFinalize
+2026-04-05 00:17:13, Info                  CBS    CBS Engine already deactivated
+2026-04-05 00:17:13, Info                  CBS    CBS Engine already deactivated
+2026-04-05 00:17:13, Info                  CBS    CBS Engine already deactivated
+2026-04-05 00:17:13, Info                  CBS    CBS Engine already deactivated
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: ComponentAnalyzerFinalize
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: PackageTrackerFinalize
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CoreResourcesUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: SessionManagerFinalize
+2026-04-05 00:17:13, Info                  CBS    Lock: Lock removed: CSIInventoryCriticalSection, level: 64, total lock:10
+2026-04-05 00:17:13, Info                  CBS    Lock: Lock removed: CCbsSessionManager, level: 11, total lock:9
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CapabilityManagerFinalize
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: PublicObjectMonitorFinalize
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: Enter vCoreInitializeLock
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: WcpUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: DrupUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CfgMgr32Unload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: DpxUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: SrUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: TurboStackUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: TurboContainerUnload
+2026-04-05 00:17:13, Info                  CBS    TurboContainer unload Successful
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CbsEsdUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CbsOneSettingsFinalize
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: CbsEventUnregister
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: AppContainerUnload
+2026-04-05 00:17:13, Info                  CBS    CbsCoreFinalize: WdsUnload, logging from cbscore will end.
+2026-04-05 00:17:13, Info                  CBS    Ending TiWorker finalization.
+2026-04-05 00:17:13, Info                  CBS    Ending the TrustedInstaller main loop.
+2026-04-05 00:17:13, Info                  CBS    Starting TrustedInstaller finalization.
+2026-04-05 00:17:13, Info                  CBS    Winlogon: Simplifying Winlogon CreateSession notifications
+2026-04-05 00:17:13, Info                  CBS    Winlogon: Stopping notify server
+2026-04-05 00:17:13, Info                  CBS    Winlogon: Unloading SysNotify DLL
+2026-04-05 00:17:13, Info                  CBS    Lock: Lock removed: WinlogonNotifyLock, level: 8, total lock:6
+2026-04-05 00:17:13, Info                  CBS    Ending TrustedInstaller finalization.

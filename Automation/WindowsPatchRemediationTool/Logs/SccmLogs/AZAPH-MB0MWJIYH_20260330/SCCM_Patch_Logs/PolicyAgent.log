@@ -1,0 +1,1910 @@
+﻿<![LOG[Compiling policy '{010714F5}-{GMI}' version '2.00' hash 'SHA256:B83E1C8F6D8FDE9BAE2E31A4C9C6F84DF891B1C92760A5B080D6AF8F92911BE2' from 'SMS:GMI' (2026-03-26 18:42:50.347)]LOG]!><time="00:13:48.289-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policyutil.cpp:3280">
+<![LOG[[PolicyBodyDownload] Adding 2 policies to the queue.]LOG]!><time="00:13:48.321-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policystatemgr.cpp:363">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{010714F5}-{GMI}.2_00" Destination="{010714F5}-{GMI}.2.00.tmp"/>]LOG]!><time="00:13:48.411-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="policystatemgr.cpp:1491">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3498_00" Destination="{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3498.00.tmp"/>]LOG]!><time="00:13:48.413-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="policystatemgr.cpp:1491">
+<![LOG[Download of policy started - DTS job ID: '{D5D03BD1-DFFD-43FC-AA09-C57820DED192}']LOG]!><time="00:13:48.458-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="policydownloadendpoint.cpp:408">
+<![LOG[[PolicyBodyDownload] Created DTS job '{D5D03BD1-DFFD-43FC-AA09-C57820DED192}' to download 2 policies]LOG]!><time="00:13:48.458-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="policystatemgr.cpp:1765">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184348.480000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{010714F5}-{GMI}.2_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"2.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 2932;
+};
+]LOG]!><time="00:13:48.480-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184348.504000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3498_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3498.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 2932;
+};
+]LOG]!><time="00:13:48.505-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="2932" file="Event.cpp:843">
+<![LOG[DTS job '{D5D03BD1-DFFD-43FC-AA09-C57820DED192}' is finished for 2 files. ReturnCode: 0x0, Message: '']LOG]!><time="00:13:57.238-330" date="03-27-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="17288" file="policystatemgr.cpp:562">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184357.252000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{010714F5}-{GMI}.2_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"2.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 17288;
+};
+]LOG]!><time="00:13:57.253-330" date="03-27-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="17288" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184357.282000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3498_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3498.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 17288;
+};
+]LOG]!><time="00:13:57.282-330" date="03-27-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="17288" file="Event.cpp:843">
+<![LOG[Revoking policy '{010714F5}-{GMI}' version '1.00' on '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:13:57.859-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:4430">
+<![LOG[Deleting policy '{010714F5}-{GMI}' version '1.00']LOG]!><time="00:13:57.879-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:544">
+<![LOG[Revoking policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3497.00' on '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:13:58.424-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184359.314000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3497.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{0846c9d5-3340-43f5-ad66-50f8cf9ade36}";
+	ThreadID = 11148;
+};
+]LOG]!><time="00:13:59.314-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Deleting policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3497.00']LOG]!><time="00:13:59.328-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{010714F5}-{GMI}",PolicyVersion="2.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:13:59.343-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyobject.cpp:570">
+<![LOG[Applying policy {010714F5}-{GMI}]LOG]!><time="00:13:59.343-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184400.209000+000";
+	PolicyID = "{010714F5}-{GMI}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "2.00";
+	ProcessID = 11772;
+	RuleCondition = "{4C9CB9B8-91A8-442A-BF28-0908228849A9}";
+	RuleID = "{Rule_{010714F5}-{GMI}}";
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:00.209-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184400.229000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"2.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:00.229-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{152ce480-2ba8-49ad-a681-ba1b5914d60a}",PolicyVersion="3498.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:14:00.234-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyobject.cpp:570">
+<![LOG[Applying policy {152ce480-2ba8-49ad-a681-ba1b5914d60a}]LOG]!><time="00:14:00.234-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184401.108000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3498.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{293d0581-8154-41cd-9abc-9d48cdd9c618}";
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:01.108-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184401.136000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3498.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:01.136-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 2 policies successfully.]LOG]!><time="00:14:01.160-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="00:14:01.173-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="00:14:02.299-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="00:14:03.485-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 2]LOG]!><time="00:14:05.014-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time '27-03-2026 00:14:01']LOG]!><time="00:14:05.036-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="00:14:05.036-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184405.048000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 11772;
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:05.048-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="00:14:05.064-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="00:14:06.681-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="00:14:06.802-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="00:14:06.803-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326184406.825000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 11772;
+	ThreadID = 11148;
+};
+]LOG]!><time="00:14:06.825-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="00:26:49.845-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326185653.332000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11864;
+};
+]LOG]!><time="00:26:53.332-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="00:26:53.335-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326185653.342000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11864;
+};
+]LOG]!><time="00:26:53.344-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="00:26:53.358-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="00:26:53.358-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11864" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="01:30:49.952-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200052.532000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="01:30:52.532-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="01:30:52.537-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200052.543000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="01:30:52.544-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="01:30:52.569-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="01:30:52.570-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="01:37:46.074-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200748.327000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 28092;
+};
+]LOG]!><time="01:37:48.328-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Processing Machine assignments from 'SMS:GMI'. The new cookie is '2026-03-26 18:54:20.783'.]LOG]!><time="01:37:48.334-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200748.346000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 28092;
+};
+]LOG]!><time="01:37:48.346-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Received Machine delta policy update with 1 assignments]LOG]!><time="01:37:48.378-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[Compiling policy assignment '{07edcb4b-4e45-4940-b66a-d54d3b97329d}' (ver. 3.00) from 'SMS:GMI' (2026-03-26 18:54:20.783)]LOG]!><time="01:37:48.379-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="policyutil.cpp:3667">
+<![LOG[Compiling policy '{010714F5}-{GMI}' version '3.00' hash 'SHA256:62006C1C2D2269AC99D136B51E2048E72F4119AEB04B73073D02AA1AEDC26F81' from 'SMS:GMI' (2026-03-26 18:54:20.783)]LOG]!><time="01:37:48.384-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="policyutil.cpp:3280">
+<![LOG[[PolicyBodyDownload] Adding 1 policies to the queue.]LOG]!><time="01:37:48.407-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28092" file="policystatemgr.cpp:363">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{010714F5}-{GMI}.3_00" Destination="{010714F5}-{GMI}.3.00.tmp"/>]LOG]!><time="01:37:48.513-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="31648" file="policystatemgr.cpp:1491">
+<![LOG[Download of policy started - DTS job ID: '{CD1A5855-B946-4B22-A550-FC7CCA9C6FA0}']LOG]!><time="01:37:48.568-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="31648" file="policydownloadendpoint.cpp:408">
+<![LOG[[PolicyBodyDownload] Created DTS job '{CD1A5855-B946-4B22-A550-FC7CCA9C6FA0}' to download 1 policies]LOG]!><time="01:37:48.568-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="31648" file="policystatemgr.cpp:1765">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200748.595000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{010714F5}-{GMI}.3_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"3.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 31648;
+};
+]LOG]!><time="01:37:48.596-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="31648" file="Event.cpp:843">
+<![LOG[DTS job '{CD1A5855-B946-4B22-A550-FC7CCA9C6FA0}' is finished for 1 files. ReturnCode: 0x0, Message: '']LOG]!><time="01:37:57.643-330" date="03-27-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="31648" file="policystatemgr.cpp:562">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200757.661000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{010714F5}-{GMI}.3_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"3.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 31648;
+};
+]LOG]!><time="01:37:57.661-330" date="03-27-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="31648" file="Event.cpp:843">
+<![LOG[Revoking policy '{010714F5}-{GMI}' version '2.00' on '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="01:37:58.208-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200759.438000+000";
+	PolicyID = "{010714F5}-{GMI}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "2.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{Rule_{010714F5}-{GMI}}";
+	ThreadID = 28092;
+};
+]LOG]!><time="01:37:59.438-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Deleting policy '{010714F5}-{GMI}' version '2.00']LOG]!><time="01:37:59.444-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{010714F5}-{GMI}",PolicyVersion="3.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="01:37:59.461-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyobject.cpp:570">
+<![LOG[Applying policy {010714F5}-{GMI}]LOG]!><time="01:37:59.461-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200800.859000+000";
+	PolicyID = "{010714F5}-{GMI}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3.00";
+	ProcessID = 11772;
+	RuleCondition = "{906BF840-0E19-418D-967A-F83C6551F69C}";
+	RuleID = "{Rule_{010714F5}-{GMI}}";
+	ThreadID = 28092;
+};
+]LOG]!><time="01:38:00.859-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200800.877000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{010714F5}-{GMI}\",PolicyVersion=\"3.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 28092;
+};
+]LOG]!><time="01:38:00.877-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 1 policies successfully.]LOG]!><time="01:38:00.880-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="01:38:00.887-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="01:38:02.562-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="01:38:03.738-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 1]LOG]!><time="01:38:05.404-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time '27-03-2026 01:38:00']LOG]!><time="01:38:05.414-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="01:38:05.414-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200805.424000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 11772;
+	ThreadID = 28092;
+};
+]LOG]!><time="01:38:05.424-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="01:38:05.429-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="01:38:07.010-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="01:38:07.133-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="01:38:07.134-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326200807.144000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 11772;
+	ThreadID = 28092;
+};
+]LOG]!><time="01:38:07.144-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="28092" file="Event.cpp:843">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="02:47:56.079-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23640" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="02:47:56.081-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23640" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="02:47:56.147-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326211759.297000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 12600;
+};
+]LOG]!><time="02:47:59.298-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="02:47:59.303-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326211759.315000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 12600;
+};
+]LOG]!><time="02:47:59.315-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="02:47:59.344-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="02:47:59.345-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="12600" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="02:54:48.691-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="02:54:48.692-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="02:54:48.703-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326212501.588000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 28832;
+};
+]LOG]!><time="02:55:01.588-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="02:55:01.595-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260326212501.609000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 28832;
+};
+]LOG]!><time="02:55:01.610-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="02:55:01.631-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="02:55:01.632-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28832" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="14:16:35.782-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="13148" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="14:16:35.785-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="13148" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="14:16:36.021-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327084638.407000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 28916;
+};
+]LOG]!><time="14:16:38.407-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="14:16:38.411-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327084638.419000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 28916;
+};
+]LOG]!><time="14:16:38.419-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="14:16:38.436-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="14:16:38.436-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="28916" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="14:16:38.479-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17600" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327084641.418000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 17600;
+};
+]LOG]!><time="14:16:41.418-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17600" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="14:16:41.420-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17600" file="requestassignmentstask.cpp:1066">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="14:27:34.388-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327085736.122000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11148;
+};
+]LOG]!><time="14:27:36.122-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="14:27:36.125-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1066">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="14:38:38.109-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327090840.390000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32520;
+};
+]LOG]!><time="14:38:40.390-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="14:38:40.394-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327090840.408000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32520;
+};
+]LOG]!><time="14:38:40.409-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="14:38:40.434-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="14:38:40.434-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32520" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="15:35:15.223-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32484" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="15:35:15.226-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32484" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="15:35:15.268-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327100519.107000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 10648;
+};
+]LOG]!><time="15:35:19.107-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="15:35:19.111-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327100519.120000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 10648;
+};
+]LOG]!><time="15:35:19.120-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="15:35:19.124-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="15:35:19.124-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="10648" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="15:43:38.410-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327101340.701000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32812;
+};
+]LOG]!><time="15:43:40.701-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="15:43:40.707-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327101340.717000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32812;
+};
+]LOG]!><time="15:43:40.717-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="15:43:40.739-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="15:43:40.739-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32812" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="16:00:04.619-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="30328" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="16:00:04.624-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="30328" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="16:00:04.668-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327103006.832000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 3272;
+};
+]LOG]!><time="16:00:06.832-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="16:00:06.834-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327103006.838000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 3272;
+};
+]LOG]!><time="16:00:06.838-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="16:00:06.846-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="16:00:06.846-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="3272" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="16:23:44.160-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11152" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327105345.848000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11152;
+};
+]LOG]!><time="16:23:45.848-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11152" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="16:23:45.850-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11152" file="requestassignmentstask.cpp:1066">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="16:23:57.190-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327105359.473000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 19100;
+};
+]LOG]!><time="16:23:59.473-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="16:23:59.479-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327105359.491000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 19100;
+};
+]LOG]!><time="16:23:59.491-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="16:23:59.522-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="16:23:59.522-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="19100" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="16:24:34.665-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="16160" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327105436.317000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 16160;
+};
+]LOG]!><time="16:24:36.317-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="16160" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="16:24:36.319-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="16160" file="requestassignmentstask.cpp:1066">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="16:36:44.391-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35052" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="16:36:44.393-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35052" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="16:36:44.412-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327110646.483000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 25564;
+};
+]LOG]!><time="16:36:46.484-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="16:36:46.487-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327110646.492000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 25564;
+};
+]LOG]!><time="16:36:46.493-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="16:36:46.504-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="16:36:46.504-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="25564" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="16:56:38.487-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327112640.690000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 35356;
+};
+]LOG]!><time="16:56:40.691-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="16:56:40.695-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327112640.710000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 35356;
+};
+]LOG]!><time="16:56:40.711-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="16:56:40.731-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="16:56:40.731-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="35356" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="17:42:46.502-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="14452" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="17:42:46.507-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="14452" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="17:42:46.612-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327121248.908000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="17:42:48.908-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="17:42:48.913-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327121248.923000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="17:42:48.924-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="17:42:48.940-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="17:42:48.940-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="18:17:35.030-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124737.148000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11148;
+};
+]LOG]!><time="18:17:37.148-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Processing Machine assignments from 'SMS:GMI'. The new cookie is '2026-03-27 12:01:05.140'.]LOG]!><time="18:17:37.155-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124737.167000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11148;
+};
+]LOG]!><time="18:17:37.167-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Received Machine delta policy update with 1 assignments]LOG]!><time="18:17:37.190-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[Compiling policy assignment '{4ee6eea7-698b-4d00-a128-8b1a2e07214d}' (ver. 1088.00) from 'SMS:GMI' (2026-03-27 12:01:05.140)]LOG]!><time="18:17:37.190-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policyutil.cpp:3667">
+<![LOG[Compiling policy 'COMGMT00' version '1088.00' hash 'SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C' from 'SMS:GMI' (2026-03-27 12:01:05.140)]LOG]!><time="18:17:37.202-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policyutil.cpp:3280">
+<![LOG[[PolicyBodyDownload] Adding 1 policies to the queue.]LOG]!><time="18:17:37.239-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="policystatemgr.cpp:363">
+<![LOG[[PolicyBodyDownload] Downloading some policies directly]LOG]!><time="18:17:37.402-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="policystatemgr.cpp:1217">
+<![LOG[Direct downloading 1 policies with priority 1]LOG]!><time="18:17:37.402-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="policystatemgr.cpp:1228">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124737.420000+000";
+	DownloadMethod = "HTTP";
+	DownloadSource = "https://guc1sccmmp1.genmills.com/SMS_MP/.sms_pol?COMGMT00.SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1088.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 32916;
+};
+]LOG]!><time="18:17:37.421-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_CcmHttp_Status
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124738.982000+000";
+	HostName = "guc1sccmmp1.genmills.com";
+	HRESULT = "0x00000000";
+	ProcessID = 11772;
+	StatusCode = 0;
+	ThreadID = 32916;
+};
+]LOG]!><time="18:17:38.983-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124739.019000+000";
+	DownloadMethod = "HTTP";
+	DownloadSource = "https://guc1sccmmp1.genmills.com/SMS_MP/.sms_pol?COMGMT00.SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1088.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 32916;
+};
+]LOG]!><time="18:17:39.019-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="Event.cpp:843">
+<![LOG[[PolicyBodyDownload] Direct downloaded 1 policies and verified successfully.]LOG]!><time="18:17:39.040-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="32916" file="policystatemgr.cpp:1345">
+<![LOG[Revoking policy 'COMGMT00' version '1087.00' on '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="18:17:39.629-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124740.543000+000";
+	PolicyID = "COMGMT00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "1087.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{Rule_COMGMT00}";
+	ThreadID = 33096;
+};
+]LOG]!><time="18:17:40.543-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="Event.cpp:843">
+<![LOG[Deleting policy 'COMGMT00' version '1087.00']LOG]!><time="18:17:40.552-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="COMGMT00",PolicyVersion="1088.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="18:17:40.575-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyobject.cpp:570">
+<![LOG[Applying policy COMGMT00]LOG]!><time="18:17:40.576-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124741.297000+000";
+	PolicyID = "COMGMT00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "1088.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{Rule_COMGMT00}";
+	ThreadID = 33096;
+};
+]LOG]!><time="18:17:41.297-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124741.313000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1088.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 33096;
+};
+]LOG]!><time="18:17:41.314-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 1 policies successfully.]LOG]!><time="18:17:41.316-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="18:17:41.323-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="18:17:42.560-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="18:17:43.835-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="18:17:45.423-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time '27-03-2026 18:17:41']LOG]!><time="18:17:45.428-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="18:17:45.428-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124745.441000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 11772;
+	ThreadID = 33096;
+};
+]LOG]!><time="18:17:45.441-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="18:17:45.470-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="18:17:47.009-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="18:17:47.134-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="18:17:47.134-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327124747.143000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 11772;
+	ThreadID = 33096;
+};
+]LOG]!><time="18:17:47.143-330" date="03-27-2026" component="PolicyAgent" context="" type="1" thread="33096" file="Event.cpp:843">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="18:32:38.635-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327130241.317000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 27156;
+};
+]LOG]!><time="18:32:41.318-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="18:32:41.323-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327130241.333000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 27156;
+};
+]LOG]!><time="18:32:41.334-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="18:32:41.354-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="18:32:41.355-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="27156" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="20:24:18.265-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="20:24:18.268-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="20:24:18.286-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="requestassignmentstask.cpp:1175">
+<![LOG[[Assignment Request] Assignments request for User S-1-5-21-1085031214-651377827-725345543-1115289 completed with status 0x87D00231]LOG]!><time="20:24:18.829-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="2" thread="34352" file="requestassignmentstask.cpp:1082">
+<![LOG[Assignment request will be retried later.]LOG]!><time="20:24:18.829-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="requestassignmentstask.cpp:1584">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="20:25:18.864-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="requestassignmentstask.cpp:1175">
+<![LOG[[Assignment Request] Assignments request for User S-1-5-21-1085031214-651377827-725345543-1115289 completed with status 0x87D00231]LOG]!><time="20:30:51.487-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="2" thread="34352" file="requestassignmentstask.cpp:1082">
+<![LOG[Assignment request will be retried later.]LOG]!><time="20:30:51.487-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="requestassignmentstask.cpp:1584">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="20:32:51.503-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="34352" file="requestassignmentstask.cpp:1175">
+<![LOG[[Assignment Request] Assignments request for User S-1-5-21-1085031214-651377827-725345543-1115289 completed with status 0x8000000A]LOG]!><time="20:32:51.533-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="2" thread="34352" file="requestassignmentstask.cpp:1082">
+<![LOG[Reached max retries count 3. Will retry at the next polling cycle.]LOG]!><time="20:32:51.534-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="2" thread="34352" file="requestassignmentstask.cpp:1591">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="23:54:50.127-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="4596" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="23:54:50.186-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="4596" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="23:54:51.335-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="requestassignmentstask.cpp:1175">
+<![LOG[[Assignment Request] Assignments request for User S-1-5-21-1085031214-651377827-725345543-1115289 completed with status 0x87D00231]LOG]!><time="23:55:58.254-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="2" thread="23384" file="requestassignmentstask.cpp:1082">
+<![LOG[Assignment request will be retried later.]LOG]!><time="23:55:58.254-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="requestassignmentstask.cpp:1584">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="23:56:58.280-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327182701.341000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 23384;
+};
+]LOG]!><time="23:57:01.341-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="23:57:01.346-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327182701.359000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 23384;
+};
+]LOG]!><time="23:57:01.359-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="23:57:01.383-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="23:57:01.383-330" date="03-27-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="23384" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="00:13:08.069-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184310.447000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11384;
+};
+]LOG]!><time="00:13:10.447-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="Event.cpp:843">
+<![LOG[Processing Machine assignments from 'SMS:GMI'. The new cookie is '2026-03-27 18:33:30.343'.]LOG]!><time="00:13:10.461-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184310.472000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11384;
+};
+]LOG]!><time="00:13:10.472-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="Event.cpp:843">
+<![LOG[Received Machine delta policy update with 1 assignments]LOG]!><time="00:13:10.495-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[Compiling policy assignment '{98ba82f2-499b-4e1f-b078-5fdc408e7c91}' (ver. 3499.00) from 'SMS:GMI' (2026-03-27 18:33:30.343)]LOG]!><time="00:13:10.496-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="policyutil.cpp:3667">
+<![LOG[Compiling policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3499.00' hash 'SHA256:3FA6A98CC785EE55021AA57BCDFB0EB58E077F0F6A1CB00C3787638CB695CE31' from 'SMS:GMI' (2026-03-27 18:33:30.343)]LOG]!><time="00:13:10.504-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="policyutil.cpp:3280">
+<![LOG[[PolicyBodyDownload] Adding 1 policies to the queue.]LOG]!><time="00:13:10.528-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11384" file="policystatemgr.cpp:363">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3499_00" Destination="{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3499.00.tmp"/>]LOG]!><time="00:13:10.632-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policystatemgr.cpp:1491">
+<![LOG[Download of policy started - DTS job ID: '{9C04C551-8B29-49C5-A2DC-ABACAFFD8578}']LOG]!><time="00:13:10.684-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policydownloadendpoint.cpp:408">
+<![LOG[[PolicyBodyDownload] Created DTS job '{9C04C551-8B29-49C5-A2DC-ABACAFFD8578}' to download 1 policies]LOG]!><time="00:13:10.684-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="11148" file="policystatemgr.cpp:1765">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184310.713000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3499_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3499.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 11148;
+};
+]LOG]!><time="00:13:10.713-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[DTS job '{9C04C551-8B29-49C5-A2DC-ABACAFFD8578}' is finished for 1 files. ReturnCode: 0x0, Message: '']LOG]!><time="00:13:20.901-330" date="03-28-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="11384" file="policystatemgr.cpp:562">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184320.916000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3499_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3499.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 11384;
+};
+]LOG]!><time="00:13:20.916-330" date="03-28-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="11384" file="Event.cpp:843">
+<![LOG[Revoking policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3498.00' on '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:13:21.629-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184322.602000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3498.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{293d0581-8154-41cd-9abc-9d48cdd9c618}";
+	ThreadID = 7796;
+};
+]LOG]!><time="00:13:22.603-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="Event.cpp:843">
+<![LOG[Deleting policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3498.00']LOG]!><time="00:13:22.612-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{152ce480-2ba8-49ad-a681-ba1b5914d60a}",PolicyVersion="3499.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\Machine\RequestedConfig']LOG]!><time="00:13:22.632-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyobject.cpp:570">
+<![LOG[Applying policy {152ce480-2ba8-49ad-a681-ba1b5914d60a}]LOG]!><time="00:13:22.632-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184323.249000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3499.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{ee0e68d2-861f-4913-bcf8-49c1bd5e6351}";
+	ThreadID = 7796;
+};
+]LOG]!><time="00:13:23.249-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184323.259000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3499.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 7796;
+};
+]LOG]!><time="00:13:23.260-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 1 policies successfully.]LOG]!><time="00:13:23.261-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="00:13:23.265-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="00:13:23.935-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="00:13:24.646-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 1]LOG]!><time="00:13:25.565-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time '28-03-2026 00:13:23']LOG]!><time="00:13:25.571-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="00:13:25.571-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184325.578000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 11772;
+	ThreadID = 7796;
+};
+]LOG]!><time="00:13:25.578-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="00:13:25.582-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="00:13:26.584-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="00:13:26.654-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="00:13:26.654-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327184326.658000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 11772;
+	ThreadID = 7796;
+};
+]LOG]!><time="00:13:26.659-330" date="03-28-2026" component="PolicyAgent" context="" type="1" thread="7796" file="Event.cpp:843">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="00:40:11.969-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327191014.607000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="00:40:14.608-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="00:40:14.613-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327191014.624000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 11148;
+};
+]LOG]!><time="00:40:14.624-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="00:40:14.645-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="00:40:14.645-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11148" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="01:50:08.252-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="29608" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260327202010.213000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 29608;
+};
+]LOG]!><time="01:50:10.214-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="29608" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="01:50:10.217-330" date="03-28-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="29608" file="requestassignmentstask.cpp:1066">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="13:12:17.007-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074218.620000+000";
+	ProcessID = 11772;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11480;
+};
+]LOG]!><time="13:12:18.620-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="Event.cpp:843">
+<![LOG[Processing Machine assignments from 'SMS:GMI'. The new cookie is '2026-03-29 18:03:25.667'.]LOG]!><time="13:12:18.626-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074218.630000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 11480;
+};
+]LOG]!><time="13:12:18.630-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="Event.cpp:843">
+<![LOG[Received Machine delta policy update with 3 assignments]LOG]!><time="13:12:18.635-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[Compiling policy assignment '{98ba82f2-499b-4e1f-b078-5fdc408e7c91}' (ver. 3501.00) from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.635-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3667">
+<![LOG[Compiling policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3501.00' hash 'SHA256:20F69AEDF3A57516FA513F3379A163C94D7920798EA648C411AAA7C211CDC438' from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.645-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3280">
+<![LOG[Compiling policy assignment '{905d861b-baad-4a92-9d38-ee0a2318afea}' (ver. 20.00) from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.654-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3667">
+<![LOG[Compiling policy '{d8dc58cd-e699-4767-b645-404e9829e4cd}' version '20.00' hash 'SHA256:9B646DB54B9CA0D6792D0BB3E38F2552E4DFF0117327738C07DD0DBBB9034680' from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.654-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3280">
+<![LOG[Compiling policy assignment '{4ee6eea7-698b-4d00-a128-8b1a2e07214d}' (ver. 1092.00) from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.662-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3667">
+<![LOG[Compiling policy 'COMGMT00' version '1092.00' hash 'SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C' from 'SMS:GMI' (2026-03-29 18:03:25.667)]LOG]!><time="13:12:18.664-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policyutil.cpp:3280">
+<![LOG[[PolicyBodyDownload] Adding 3 policies to the queue.]LOG]!><time="13:12:18.672-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="11480" file="policystatemgr.cpp:363">
+<![LOG[[PolicyBodyDownload] Downloading some policies directly]LOG]!><time="13:12:18.721-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1217">
+<![LOG[Direct downloading 1 policies with priority 1]LOG]!><time="13:12:18.721-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1228">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074218.727000+000";
+	DownloadMethod = "HTTP";
+	DownloadSource = "https://guc1sccmmp2.genmills.com/SMS_MP/.sms_pol?COMGMT00.SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1092.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 18004;
+};
+]LOG]!><time="13:12:18.727-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_CcmHttp_Status
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074219.834000+000";
+	HostName = "guc1sccmmp2.genmills.com";
+	HRESULT = "0x00000000";
+	ProcessID = 11772;
+	StatusCode = 0;
+	ThreadID = 18004;
+};
+]LOG]!><time="13:12:19.834-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074219.850000+000";
+	DownloadMethod = "HTTP";
+	DownloadSource = "https://guc1sccmmp2.genmills.com/SMS_MP/.sms_pol?COMGMT00.SHA256:D9B562733D2BA843C2121758A0CE570B996542141198F1C16B800B977DBBA64C";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1092.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 18004;
+};
+]LOG]!><time="13:12:19.850-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="Event.cpp:843">
+<![LOG[[PolicyBodyDownload] Direct downloaded 1 policies and verified successfully.]LOG]!><time="13:12:19.860-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1345">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00" Destination="{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501.00.tmp"/>]LOG]!><time="13:12:19.860-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1491">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00" Destination="{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp"/>]LOG]!><time="13:12:19.861-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1491">
+<![LOG[Download of policy started - DTS job ID: '{BCE792F8-449D-49B0-A8E9-AB2442647E2D}']LOG]!><time="13:12:19.909-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policydownloadendpoint.cpp:408">
+<![LOG[[PolicyBodyDownload] Created DTS job '{BCE792F8-449D-49B0-A8E9-AB2442647E2D}' to download 2 policies]LOG]!><time="13:12:19.909-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="policystatemgr.cpp:1765">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074219.934000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 18004;
+};
+]LOG]!><time="13:12:19.934-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074219.960000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 18004;
+};
+]LOG]!><time="13:12:19.960-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="18004" file="Event.cpp:843">
+<![LOG[Revoking policy 'COMGMT00' version '1088.00' on '\\.\ROOT\ccm\Policy\Machine\RequestedConfig']LOG]!><time="13:12:20.376-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074220.795000+000";
+	PolicyID = "COMGMT00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "1088.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{Rule_COMGMT00}";
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:20.795-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Deleting policy 'COMGMT00' version '1088.00']LOG]!><time="13:12:20.800-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="COMGMT00",PolicyVersion="1092.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\Policy\Machine\RequestedConfig']LOG]!><time="13:12:20.804-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyobject.cpp:570">
+<![LOG[Applying policy COMGMT00]LOG]!><time="13:12:20.804-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074221.144000+000";
+	PolicyID = "COMGMT00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "1092.00";
+	ProcessID = 11772;
+	RuleCondition = "";
+	RuleID = "{Rule_COMGMT00}";
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:21.144-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074221.152000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\Policy\\Machine\\RequestedConfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"COMGMT00\",PolicyVersion=\"1092.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 11772;
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:21.152-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 1 policies successfully.]LOG]!><time="13:12:21.154-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="13:12:21.157-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="13:12:21.635-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="13:12:22.151-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="13:12:22.915-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time '30-03-2026 13:12:21']LOG]!><time="13:12:22.917-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="13:12:22.917-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074222.921000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 11772;
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:22.921-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="13:12:22.925-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="13:12:23.796-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="13:12:23.855-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="13:12:23.855-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074223.868000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 11772;
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:23.868-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Processing Logon event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="13:12:26.719-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="policyevaluatorendpoint.cpp:725">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="13:12:26.722-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="13:12:26.741-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074229.069000+000";
+	ProcessID = 11772;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:29.069-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="13:12:29.087-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074229.098000+000";
+	ProcessID = 11772;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 32528;
+};
+]LOG]!><time="13:12:29.098-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="13:12:29.117-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="13:12:29.117-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="32528" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Starting up the policy agent.]LOG]!><time="13:15:32.172-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="8744" file="policyevaluatorendpoint.cpp:838">
+<![LOG[User policy is enabled]LOG]!><time="13:15:32.188-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="8744" file="globals.cpp:409">
+<![LOG[Policy namespace evaluation for user 'S-1-5-21-1085031214-651377827-725345543-1115289' is randomized to 128 minutes later, or when new policies arrived.]LOG]!><time="13:15:32.282-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="8744" file="PolicyNamespaceCache.cpp:1850">
+<![LOG[DTS job [{BCE792F8-449D-49B0-A8E9-AB2442647E2D}] not found. Will check if the files are downloaded and redownload when needed.]LOG]!><time="13:15:32.690-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="8744" file="policystatemgr.cpp:168">
+<![LOG[ActualConfig update is pending.]LOG]!><time="13:15:32.706-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="8744" file="policyevaluatorendpoint.cpp:860">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00" Destination="{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501.00.tmp"/>]LOG]!><time="13:15:32.737-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="policystatemgr.cpp:1491">
+<![LOG[PolicyDownload: <File Source=".sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00" Destination="{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp"/>]LOG]!><time="13:15:32.737-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="policystatemgr.cpp:1491">
+<![LOG[Download of policy started - DTS job ID: '{51B8A063-38AA-4AFB-A2AE-2A1B1C65D9BD}']LOG]!><time="13:15:32.784-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="policydownloadendpoint.cpp:408">
+<![LOG[[PolicyBodyDownload] Created DTS job '{51B8A063-38AA-4AFB-A2AE-2A1B1C65D9BD}' to download 2 policies]LOG]!><time="13:15:32.784-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="policystatemgr.cpp:1765">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074532.825000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12984;
+};
+]LOG]!><time="13:15:32.825-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="Event.cpp:843">
+<![LOG[Status Agent hasn't been initialized yet. Attempting to create pending event.]LOG]!><time="13:15:32.825-330" date="03-30-2026" component="PolicyAgent" context="" type="2" thread="12984" file="Event.cpp:874">
+<![LOG[Raising pending event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074532.825000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12984;
+};
+]LOG]!><time="13:15:32.825-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="Event.cpp:911">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074532.871000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12984;
+};
+]LOG]!><time="13:15:32.871-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="Event.cpp:843">
+<![LOG[Status Agent hasn't been initialized yet. Attempting to create pending event.]LOG]!><time="13:15:32.871-330" date="03-30-2026" component="PolicyAgent" context="" type="2" thread="12984" file="Event.cpp:874">
+<![LOG[Raising pending event:
+
+instance of CCM_PolicyAgent_PolicyDownloadStarted
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074532.871000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12984;
+};
+]LOG]!><time="13:15:32.871-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="12984" file="Event.cpp:911">
+<![LOG[DTS job '{BCE792F8-449D-49B0-A8E9-AB2442647E2D}' is finished for 2 files. ReturnCode: 0x80200001, Message: 'Error re-synchronizing with BITS job.']LOG]!><time="13:15:37.168-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="8544" file="policystatemgr.cpp:562">
+<![LOG[Cannot find DTS job '{BCE792F8-449D-49B0-A8E9-AB2442647E2D}' in the tracking map.]LOG]!><time="13:15:37.168-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="2" thread="8544" file="policystatemgr.cpp:577">
+<![LOG[Policy {152ce480-2ba8-49ad-a681-ba1b5914d60a}:3501.00 file is not found on local. Download failed.]LOG]!><time="13:15:37.168-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="3" thread="8544" file="policystatemgr.cpp:660">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadFailed
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074537.184000+000";
+	DownloadErrorInfo = 
+instance of CCM_BitsDownloadMethod_ErrorInfo
+{
+	ErrorCode = 2149580801;
+	ErrorMessage = "Error re-synchronizing with BITS job.";
+};
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 8544;
+};
+]LOG]!><time="13:15:37.184-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="8544" file="Event.cpp:843">
+<![LOG[Policy {d8dc58cd-e699-4767-b645-404e9829e4cd}:20.00 file is not found on local. Download failed.]LOG]!><time="13:15:37.200-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="3" thread="8544" file="policystatemgr.cpp:660">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadFailed
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074537.216000+000";
+	DownloadErrorInfo = 
+instance of CCM_BitsDownloadMethod_ErrorInfo
+{
+	ErrorCode = 2149580801;
+	ErrorMessage = "Error re-synchronizing with BITS job.";
+};
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 8544;
+};
+]LOG]!><time="13:15:37.216-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="8544" file="Event.cpp:843">
+<![LOG[DTS job '{51B8A063-38AA-4AFB-A2AE-2A1B1C65D9BD}' is finished for 2 files. ReturnCode: 0x0, Message: '']LOG]!><time="13:15:47.278-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="12796" file="policystatemgr.cpp:562">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074547.285000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3501_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12796;
+};
+]LOG]!><time="13:15:47.285-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="12796" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyDownloadSucceeded
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074547.294000+000";
+	DownloadMethod = "BITS";
+	DownloadSource = "http://<mp>/SMS_MP/.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 12796;
+};
+]LOG]!><time="13:15:47.294-330" date="03-30-2026" component="PolicyAgent_PolicyDownload" context="" type="1" thread="12796" file="Event.cpp:843">
+<![LOG[Revoking policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3499.00' on '\\.\ROOT\ccm\policy\machine\requestedconfig']LOG]!><time="13:15:55.077-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074555.481000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3499.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{ee0e68d2-861f-4913-bcf8-49c1bd5e6351}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:55.481-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Deleting policy '{152ce480-2ba8-49ad-a681-ba1b5914d60a}' version '3499.00']LOG]!><time="13:15:55.485-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:544">
+<![LOG[Revoking policy '{d8dc58cd-e699-4767-b645-404e9829e4cd}' version '19.00' on '\\.\ROOT\ccm\policy\machine\requestedconfig']LOG]!><time="13:15:55.751-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:4430">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074556.084000+000";
+	PolicyID = "{d8dc58cd-e699-4767-b645-404e9829e4cd}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "19.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{72eb1418-a609-4e93-8744-7ea75b0d292e}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:56.084-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleRevoked
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074556.448000+000";
+	PolicyID = "{d8dc58cd-e699-4767-b645-404e9829e4cd}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "19.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{72ae94d9-f06e-4156-a74b-dea925ead089}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:56.448-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Deleting policy '{d8dc58cd-e699-4767-b645-404e9829e4cd}' version '19.00']LOG]!><time="13:15:56.456-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:544">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{152ce480-2ba8-49ad-a681-ba1b5914d60a}",PolicyVersion="3501.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\machine\requestedconfig']LOG]!><time="13:15:56.456-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyobject.cpp:570">
+<![LOG[Applying policy {152ce480-2ba8-49ad-a681-ba1b5914d60a}]LOG]!><time="13:15:56.456-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074556.780000+000";
+	PolicyID = "{152ce480-2ba8-49ad-a681-ba1b5914d60a}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "3501.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{1356cae8-0c4b-458b-91fe-eca1cb562099}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:56.780-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074556.782000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{152ce480-2ba8-49ad-a681-ba1b5914d60a}\",PolicyVersion=\"3501.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:56.782-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Evaluating and applying policy 'CCM_Policy_Policy5.PolicyID="{d8dc58cd-e699-4767-b645-404e9829e4cd}",PolicyVersion="20.00",PolicySource="SMS:GMI"' to '\\.\ROOT\ccm\policy\machine\requestedconfig']LOG]!><time="13:15:56.782-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyobject.cpp:570">
+<![LOG[Applying policy {d8dc58cd-e699-4767-b645-404e9829e4cd}]LOG]!><time="13:15:56.782-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:4630">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074557.165000+000";
+	PolicyID = "{d8dc58cd-e699-4767-b645-404e9829e4cd}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "20.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{3e58b7a5-6ac0-42a1-b41a-1774f30b695d}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:57.165-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyRuleApplied
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074557.996000+000";
+	PolicyID = "{d8dc58cd-e699-4767-b645-404e9829e4cd}";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicySource = "SMS:GMI";
+	PolicyVersion = "20.00";
+	ProcessID = 12300;
+	RuleCondition = "";
+	RuleID = "{45061d78-64ab-4fca-b869-717b2a91f3ba}";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:57.998-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_PolicyEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074558.001000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	PolicyPath = "CCM_Policy_Policy5.PolicyID=\"{d8dc58cd-e699-4767-b645-404e9829e4cd}\",PolicyVersion=\"20.00\",PolicySource=\"SMS:GMI\"";
+	ProcessID = 12300;
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:58.001-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[[PolicyEval] Applied 2 policies successfully.]LOG]!><time="13:15:58.001-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policystatemgr.cpp:998">
+<![LOG[Updating settings for machine. Update flags 0x0]LOG]!><time="13:15:58.014-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6672">
+<![LOG[!!!!!!!!! Partial Instance ccm_service_resourceprofileconfiguration.dummykey="1"]LOG]!><time="13:15:58.470-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:5678">
+<![LOG[Updating policy instances for user 'S-1-5-18'. Total RequestedConfig policy instance(s) : 1972]LOG]!><time="13:15:58.959-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 2]LOG]!><time="13:15:59.641-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6495">
+<![LOG[Namespace for user 'S-1-5-18' last update time 'Mon Mar 30 13:15:58 2026']LOG]!><time="13:15:59.648-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="PolicyNamespaceCache.cpp:996">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\machine\requestedconfig' successfully]LOG]!><time="13:15:59.648-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074559.652000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\machine\\requestedconfig";
+	ProcessID = 12300;
+	ThreadID = 9008;
+};
+]LOG]!><time="13:15:59.652-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Updating settings for S_1_1_0. Update flags 0x2]LOG]!><time="13:15:59.655-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6672">
+<![LOG[Updating policy instances for user 'S-1-1-0'. Total RequestedConfig policy instance(s) : 69]LOG]!><time="13:16:00.431-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6397">
+<![LOG[New/Changed ActualConfig policy instance(s) : 0]LOG]!><time="13:16:00.476-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6495">
+<![LOG[[PolicyUpdate] Updated namespace '\\.\ROOT\ccm\policy\S_1_1_0\ActualConfig' successfully]LOG]!><time="13:16:00.476-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="policyutil.cpp:6543">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_SettingsEvaluationComplete
+{
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074600.476000+000";
+	PolicyNamespace = "\\\\.\\ROOT\\ccm\\policy\\S_1_1_0\\ActualConfig";
+	ProcessID = 12300;
+	ThreadID = 9008;
+};
+]LOG]!><time="13:16:00.476-330" date="03-30-2026" component="PolicyAgent" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Processing Logon event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="13:17:34.111-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="8684" file="policyevaluatorendpoint.cpp:725">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="13:17:34.131-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="8684" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="13:17:42.362-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074746.846000+000";
+	ProcessID = 12300;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:17:46.850-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="13:17:46.873-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330074746.917000+000";
+	ProcessID = 12300;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 9008;
+};
+]LOG]!><time="13:17:46.917-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="13:17:46.935-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="13:17:46.935-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="9008" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Starting up the policy agent.]LOG]!><time="13:25:36.281-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="23356" file="policyevaluatorendpoint.cpp:838">
+<![LOG[User policy is enabled]LOG]!><time="13:25:36.435-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="23356" file="globals.cpp:409">
+<![LOG[Policy namespace evaluation for user 'S-1-5-21-1085031214-651377827-725345543-1115289' is randomized to 120 minutes later, or when new policies arrived.]LOG]!><time="13:25:36.834-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="23356" file="PolicyNamespaceCache.cpp:1850">
+<![LOG[ActualConfig update is pending.]LOG]!><time="13:25:39.949-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="23356" file="policyevaluatorendpoint.cpp:860">
+<![LOG[Processing Logon event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="13:26:00.377-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="24928" file="policyevaluatorendpoint.cpp:725">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="13:26:00.377-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="24928" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="13:26:04.097-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330075607.665000+000";
+	ProcessID = 4616;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 20708;
+};
+]LOG]!><time="13:26:07.665-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="13:26:07.679-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330075607.697000+000";
+	ProcessID = 4616;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 20708;
+};
+]LOG]!><time="13:26:07.697-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="13:26:07.713-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="13:26:07.713-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="20708" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Requesting Machine policy assignments from authority 'SMS:GMI']LOG]!><time="13:52:55.041-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="2608" file="requestassignmentstask.cpp:1192">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330082256.903000+000";
+	ProcessID = 4616;
+	ResourceName = "AZAPH-MB0MWJIYH";
+	ResourceType = "Machine";
+	ThreadID = 2608;
+};
+]LOG]!><time="13:52:56.903-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="2608" file="Event.cpp:843">
+<![LOG[[Assignment Request] No new assignments for Machine AZAPH-MB0MWJIYH]LOG]!><time="13:52:56.906-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="2608" file="requestassignmentstask.cpp:1066">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="14:23:03.627-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330085305.899000+000";
+	ProcessID = 4616;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 26308;
+};
+]LOG]!><time="14:23:05.899-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="14:23:05.908-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330085305.919000+000";
+	ProcessID = 4616;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 26308;
+};
+]LOG]!><time="14:23:05.919-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="14:23:05.940-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="14:23:05.940-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="26308" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Processing Unlock event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="14:42:11.054-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="21988" file="policyevaluatorendpoint.cpp:760">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="14:42:11.056-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="21988" file="policyutil.cpp:9215">
+<![LOG[Requesting User policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289' from authority 'SMS:GMI'. IsDomainUser = 1, IsCloudUser = 1]LOG]!><time="14:42:11.094-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="requestassignmentstask.cpp:1175">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsRequested
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330091213.157000+000";
+	ProcessID = 4616;
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 17532;
+};
+]LOG]!><time="14:42:13.158-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="Event.cpp:843">
+<![LOG[Processing User assignments from 'SMS:GMI'. The new cookie is '2026-03-23 14:38:23.893'.]LOG]!><time="14:42:13.162-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="replyassignmentsendpoint.cpp:1199">
+<![LOG[Raising event:
+
+instance of CCM_PolicyAgent_AssignmentsReceived
+{
+	AuthorityName = "SMS:GMI";
+	ClientID = "GUID:3443F2E3-41CA-4E70-93A6-93EBB9EA6493";
+	DateTime = "20260330091213.171000+000";
+	ProcessID = 4616;
+	ReplyType = "Delta";
+	ResourceName = "S-1-5-21-1085031214-651377827-725345543-1115289";
+	ResourceType = "User";
+	ThreadID = 17532;
+};
+]LOG]!><time="14:42:13.171-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="Event.cpp:843">
+<![LOG[Received User delta policy update with 0 assignments]LOG]!><time="14:42:13.191-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="replyassignmentsendpoint.cpp:1645">
+<![LOG[User 'S-1-5-21-1085031214-651377827-725345543-1115289' is member of 8 Domain Security Groups]LOG]!><time="14:42:13.191-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="17532" file="replyassignmentsendpoint.cpp:846">
+<![LOG[Starting up the policy agent.]LOG]!><time="14:46:11.786-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="12876" file="policyevaluatorendpoint.cpp:838">
+<![LOG[User policy is enabled]LOG]!><time="14:46:11.802-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="12876" file="globals.cpp:409">
+<![LOG[Policy namespace evaluation for user 'S-1-5-21-1085031214-651377827-725345543-1115289' is randomized to 75 minutes later, or when new policies arrived.]LOG]!><time="14:46:11.897-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="12876" file="PolicyNamespaceCache.cpp:1850">
+<![LOG[ActualConfig update is pending.]LOG]!><time="14:46:12.373-330" date="03-30-2026" component="PolicyEvaluator_PostStartup" context="" type="1" thread="12876" file="policyevaluatorendpoint.cpp:860">
+<![LOG[Processing Logon event for user S-1-5-21-1085031214-651377827-725345543-1115289]LOG]!><time="14:46:18.382-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="5344" file="policyevaluatorendpoint.cpp:725">
+<![LOG[Triggered requesting user policy assignments for 'S-1-5-21-1085031214-651377827-725345543-1115289']LOG]!><time="14:46:18.389-330" date="03-30-2026" component="PolicyAgent_RequestAssignments" context="" type="1" thread="5344" file="policyutil.cpp:9215">

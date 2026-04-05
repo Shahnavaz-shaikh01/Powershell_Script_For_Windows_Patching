@@ -1,0 +1,172 @@
+﻿<![LOG[DTSJob({AD8DDBA2-52AE-44D7-BF5F-9D5B306B1E4D}): state changing from 'DownloadingData' to state 'Error'.]LOG]!><time="00:22:19.450+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="10652" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({AD8DDBA2-52AE-44D7-BF5F-9D5B306B1E4D}): state changing from 'Error' to state 'NotifiedComplete'.]LOG]!><time="00:22:19.467+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="84400" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({AD8DDBA2-52AE-44D7-BF5F-9D5B306B1E4D}): Job has completed: Status : ERROR (0x80190193), Start time : 04/05/2026 00:22:18, Completion time : 04/05/2026 00:22:19, Elapsed time : 0 seconds]LOG]!><time="00:22:19.468+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="84400" file="dtsjob.cpp:735">
+<![LOG[UpdateURLWithTransportSettings(): OLD URL - https://guc1sccmmp3.genmills.com:443/SMS_MP]LOG]!><time="00:29:11.275+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="CcmUtilLib.cpp:3932">
+<![LOG[UpdateURLWithTransportSettings(): NEW URL - https://guc1sccmmp3.genmills.com:443/SMS_MP]LOG]!><time="00:29:11.275+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="CcmUtilLib.cpp:3944">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.Application_5832274c-5161-4b68-b0d2-41282eeb2068:2&Hash=927E8E4E2F275318CED1587EDB171DFE3CE0A712F1860471BECA2B0E60251A3E&Compression=zlib,dest={896C41D7-9C99-409A-88F0-F9667EAAE50B}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.285+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.Application_6b2eb6de-5fe2-4c87-9056-3d5b14d4c0bd:3&Hash=B05C245E31963006FD632036C5C7262A6FAEA2EB6D35365DCC10A0B6F72AA93E&Compression=zlib,dest={5912D0B7-7058-4771-8032-9F8DB14EC70B}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.286+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.DeploymentType_dcf36503-158d-4012-80ed-75088a1b7f18:3&Hash=CF51AAC6526A0509F0EF5BD2B93FA5140EE135B58821FD1A85AC063E51763C97&Compression=zlib,dest={344DEAD1-9829-4A36-BECF-522905C3338E}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.287+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.DeploymentType_e4efebcb-590d-45a7-a413-ba9e420f275a:2&Hash=656C60F125FF15A6F5C965253F8ED3290288A720BFB9A5A894C577F1CF4DF73F&Compression=zlib,dest={FC55959F-81B9-4EB0-801B-18F8E9C6CA83}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.288+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.RequiredApplication_5832274c-5161-4b68-b0d2-41282eeb2068:2&Hash=3444EC8E56DEA8CC659150BAE97159D35C2A5727732CC9BBD7ECA26B864DC1DC&Compression=zlib,dest={CAE3C7E8-C7B1-4274-BE3B-8EB85CBE694A}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.290+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.RequiredApplication_6b2eb6de-5fe2-4c87-9056-3d5b14d4c0bd:3&Hash=B5F67B5FDE389A1FAA653487ECDCA86D6B538286C08B214D4EEE6D91EA230E0D&Compression=zlib,dest={7522FDE2-3FB0-431F-B451-F85B2D36F17F}_Model_VS.zip) pair from manifest.]LOG]!><time="00:29:11.291+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63/RequiredApplication_dd22c82b-8a4b-47c2-b883-84d5d4091deb/12/MANIFEST&Hash=188A19987D5A3599232861E138CE6E05FE69BCEC4DD721ED2F1B75E2480FBD78&Compression=zlib,dest={A4ED0B53-2EE4-43CC-9010-7A411378257B}_1.zip) pair from manifest.]LOG]!><time="00:29:11.292+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[Added (source=.sms_dcm?Id&DocumentId=ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63/RequiredApplication_dd22c82b-8a4b-47c2-b883-84d5d4091deb/12/PROPERTIES&Hash=A45003114C2558B737CFF4B02775D8739869946D1A95EF8779BF740670A2272C&Compression=zlib,dest={A4ED0B53-2EE4-43CC-9010-7A411378257B}_2.zip) pair from manifest.]LOG]!><time="00:29:11.293+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="util.cpp:3361">
+<![LOG[DataTransferService: DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): state changing from 'New' to state 'RetrievedManifest'.]LOG]!><time="00:29:11.293+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="datatransferservice.cpp:1524">
+<![LOG[DataTransferService: DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}) - created to download from 'https://guc1sccmmp3.genmills.com:443/SMS_MP' to 'C:\windows\CCM\CIDownloader\Staging'.]LOG]!><time="00:29:11.298+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="68692" file="datatransferservice.cpp:337">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): state changing from 'RetrievedManifest' to state 'PendingDownload'.]LOG]!><time="00:29:11.298+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="dtsjob.cpp:1463">
+<![LOG[DTSFlag is 0x00a09c82]LOG]!><time="00:29:11.323+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: ]LOG]!><time="00:29:11.323+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:29:11.327+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="bitshelper.cpp:407">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): state changing from 'PendingDownload' to state 'DownloadingData'.]LOG]!><time="00:29:11.377+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}):CDTSJob::JobError - BITS Job ID='{0E49243E-D9B1-4206-9A1C-82713DE09250}' ErrorCode=0x80190193]LOG]!><time="00:29:12.111+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="67204" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:29:12.111+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="67204" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405052912.127000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 67204;
+};
+]LOG]!><time="00:29:12.127+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="67204" file="Event.cpp:843">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}):CDTSJob::HandleDownloadError - BITS job {0E49243E-D9B1-4206-9A1C-82713DE09250} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_dcm?Id&DocumentId=urn:policy-platform:policy.microsoft.com:smlif:ms.dcm.ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63.Application_6b2eb6de-5fe2-4c87-9056-3d5b14d4c0bd:3&Hash=B05C245E31963006FD632036C5C7262A6FAEA2EB6D35365DCC10A0B6F72AA93E&Compression=zlib to destination C:\windows\CCM\CIDownloader\Staging\{5912D0B7-7058-4771-8032-9F8DB14EC70B}_Model_VS.zip with error 0x80190193]LOG]!><time="00:29:12.140+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="67204" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): state changing from 'DownloadingData' to state 'Error'.]LOG]!><time="00:29:12.148+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="67204" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): state changing from 'Error' to state 'NotifiedComplete'.]LOG]!><time="00:29:12.155+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({EE2BB593-7137-4F68-BBDD-DAC80F52B597}): Job has completed: Status : ERROR (0x80190193), Start time : 04/05/2026 00:29:11, Completion time : 04/05/2026 00:29:12, Elapsed time : 0 seconds]LOG]!><time="00:29:12.157+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="12136" file="dtsjob.cpp:735">
+<![LOG[UpdateURLWithTransportSettings(): OLD URL - https://guc1sccmmp3.genmills.com/SMS_MP]LOG]!><time="00:37:05.686+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="CcmUtilLib.cpp:3932">
+<![LOG[UpdateURLWithTransportSettings(): NEW URL - https://guc1sccmmp3.genmills.com:443/SMS_MP]LOG]!><time="00:37:05.686+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="CcmUtilLib.cpp:3944">
+<![LOG[Added (source=.sms_pol?GMI22920-GMI01991-965348CE.1_00,dest=GMI22920-GMI01991-965348CE.1.00.tmp) pair from manifest.]LOG]!><time="00:37:05.694+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[Added (source=.sms_pol?ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63/AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A/VI.SHA256:E9E88290C0779362DF7D63A3BF86FDEF24A76F75651FD27343DF66E033B6DACB,dest=ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp) pair from manifest.]LOG]!><time="00:37:05.696+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[Added (source=.sms_pol?{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507_00,dest={152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507.00.tmp) pair from manifest.]LOG]!><time="00:37:05.697+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[Added (source=.sms_pol?{5720A034-840F-4877-A194-3E68B645A4F8}.SHA256:85C2286D45F65FFECB7647D1E7BA68FE4B6BC4F4C1B37B12CF7FB1368B10765D,dest={5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp) pair from manifest.]LOG]!><time="00:37:05.700+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[Added (source=.sms_pol?{C655AE95-82F1-4B2E-BFC6-54503ACBBE31}.SHA256:BFC10E48826AD299EE03B15DE055ED056BAB73158CE9771A6C7206D15201EBF2,dest={C655AE95-82F1-4B2E-BFC6-54503ACBBE31}.478.00.tmp) pair from manifest.]LOG]!><time="00:37:05.701+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[Added (source=.sms_pol?{d8dc58cd-e699-4767-b645-404e9829e4cd}.20_00,dest={d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp) pair from manifest.]LOG]!><time="00:37:05.703+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="util.cpp:3361">
+<![LOG[DataTransferService: DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): state changing from 'New' to state 'RetrievedManifest'.]LOG]!><time="00:37:05.703+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="datatransferservice.cpp:1524">
+<![LOG[DataTransferService: DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}) - created to download from 'https://guc1sccmmp3.genmills.com:443/SMS_MP' to 'C:\windows\CCM\Staging'.]LOG]!><time="00:37:05.708+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="52744" file="datatransferservice.cpp:337">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): state changing from 'RetrievedManifest' to state 'PendingDownload'.]LOG]!><time="00:37:05.708+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="72664" file="dtsjob.cpp:1463">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:05.730+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="72664" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: ]LOG]!><time="00:37:05.730+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="72664" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:05.733+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="72664" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): state changing from 'PendingDownload' to state 'DownloadingData'.]LOG]!><time="00:37:05.771+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="72664" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{316BD608-9D89-44D1-B447-12CB636E4554}' ErrorCode=0x80190193]LOG]!><time="00:37:06.507+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:06.507+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053706.510000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 65168;
+};
+]LOG]!><time="00:37:06.511+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {316BD608-9D89-44D1-B447-12CB636E4554} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7B5720A034-840F-4877-A194-3E68B645A4F8%7D.SHA256:85C2286D45F65FFECB7647D1E7BA68FE4B6BC4F4C1B37B12CF7FB1368B10765D to destination C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp with error 0x80190193]LOG]!><time="00:37:06.519+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {316BD608-9D89-44D1-B447-12CB636E4554} partially completed 0/6 with error 0x80190193 context 5]LOG]!><time="00:37:06.524+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - excluding source https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7B5720A034-840F-4877-A194-3E68B645A4F8%7D.SHA256:85C2286D45F65FFECB7647D1E7BA68FE4B6BC4F4C1B37B12CF7FB1368B10765D destination C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp and starting another BITS job]LOG]!><time="00:37:06.524+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7419">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:06.534+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: :C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp:]LOG]!><time="00:37:06.534+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:06.537+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{25FA12C0-4458-4798-B918-D54286A298B6}' ErrorCode=0x80190193]LOG]!><time="00:37:06.639+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:06.639+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053706.642000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 73760;
+};
+]LOG]!><time="00:37:06.642+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {25FA12C0-4458-4798-B918-D54286A298B6} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63/AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A/VI.SHA256:E9E88290C0779362DF7D63A3BF86FDEF24A76F75651FD27343DF66E033B6DACB to destination C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp with error 0x80190193]LOG]!><time="00:37:06.649+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="73760" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {25FA12C0-4458-4798-B918-D54286A298B6} partially completed 0/5 with error 0x80190193 context 5]LOG]!><time="00:37:06.654+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="73760" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - excluding source https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63/AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A/VI.SHA256:E9E88290C0779362DF7D63A3BF86FDEF24A76F75651FD27343DF66E033B6DACB destination C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp and starting another BITS job]LOG]!><time="00:37:06.654+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="73760" file="dtsjob.cpp:7419">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:06.664+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: :C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp;C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp:]LOG]!><time="00:37:06.664+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:06.668+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="73760" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{826A2688-6949-4583-BD4A-2A3DC79B5051}' ErrorCode=0x80190193]LOG]!><time="00:37:06.784+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:06.784+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053706.787000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 79484;
+};
+]LOG]!><time="00:37:06.788+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {826A2688-6949-4583-BD4A-2A3DC79B5051} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7Bd8dc58cd-e699-4767-b645-404e9829e4cd%7D.20_00 to destination C:\windows\CCM\Staging\{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp with error 0x80190193]LOG]!><time="00:37:06.794+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="79484" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {826A2688-6949-4583-BD4A-2A3DC79B5051} partially completed 0/4 with error 0x80190193 context 5]LOG]!><time="00:37:06.797+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="79484" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - excluding source https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7Bd8dc58cd-e699-4767-b645-404e9829e4cd%7D.20_00 destination C:\windows\CCM\Staging\{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp and starting another BITS job]LOG]!><time="00:37:06.797+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="79484" file="dtsjob.cpp:7419">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:06.804+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: :C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp;C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp;C:\windows\CCM\Staging\{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp:]LOG]!><time="00:37:06.804+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:06.808+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="79484" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{46875AA6-FA93-4680-B683-CC7BFA25A146}' ErrorCode=0x80190193]LOG]!><time="00:37:06.978+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:06.978+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053706.980000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 51348;
+};
+]LOG]!><time="00:37:06.980+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {46875AA6-FA93-4680-B683-CC7BFA25A146} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7B152ce480-2ba8-49ad-a681-ba1b5914d60a%7D.3507_00 to destination C:\windows\CCM\Staging\{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507.00.tmp with error 0x80190193]LOG]!><time="00:37:06.988+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="51348" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {46875AA6-FA93-4680-B683-CC7BFA25A146} partially completed 0/3 with error 0x80190193 context 5]LOG]!><time="00:37:06.990+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="51348" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - excluding source https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7B152ce480-2ba8-49ad-a681-ba1b5914d60a%7D.3507_00 destination C:\windows\CCM\Staging\{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507.00.tmp and starting another BITS job]LOG]!><time="00:37:06.990+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="51348" file="dtsjob.cpp:7419">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:06.997+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: :C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp;C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp;C:\windows\CCM\Staging\{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp;C:\windows\CCM\Staging\{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507.00.tmp:]LOG]!><time="00:37:06.997+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:07.001+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{E102803F-F2AB-4A9F-9B5E-1D080A758D82}' ErrorCode=0x80190193]LOG]!><time="00:37:07.117+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:07.117+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053707.121000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 65168;
+};
+]LOG]!><time="00:37:07.121+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {E102803F-F2AB-4A9F-9B5E-1D080A758D82} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?GMI22920-GMI01991-965348CE.1_00 to destination C:\windows\CCM\Staging\GMI22920-GMI01991-965348CE.1.00.tmp with error 0x80190193]LOG]!><time="00:37:07.129+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {E102803F-F2AB-4A9F-9B5E-1D080A758D82} partially completed 0/2 with error 0x80190193 context 5]LOG]!><time="00:37:07.132+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - excluding source https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?GMI22920-GMI01991-965348CE.1_00 destination C:\windows\CCM\Staging\GMI22920-GMI01991-965348CE.1.00.tmp and starting another BITS job]LOG]!><time="00:37:07.132+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="65168" file="dtsjob.cpp:7419">
+<![LOG[DTSFlag is 0x00a0bc82]LOG]!><time="00:37:07.141+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:375">
+<![LOG[Exclude file list: :C:\windows\CCM\Staging\{5720A034-840F-4877-A194-3E68B645A4F8}.1.00.tmp;C:\windows\CCM\Staging\ScopeId_DAFFA1C5-9713-4263-BCAF-57B033471E63-AuthList_D28A5455-5F69-469F-8B51-82A53C3DC42A-VI.472.00.tmp;C:\windows\CCM\Staging\{d8dc58cd-e699-4767-b645-404e9829e4cd}.20.00.tmp;C:\windows\CCM\Staging\{152ce480-2ba8-49ad-a681-ba1b5914d60a}.3507.00.tmp;C:\windows\CCM\Staging\GMI22920-GMI01991-965348CE.1.00.tmp:]LOG]!><time="00:37:07.141+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:387">
+<![LOG[Using branch cache option]LOG]!><time="00:37:07.143+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="65168" file="bitshelper.cpp:407">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - BITS Job ID='{4CBC5CA5-5E5E-48D2-9826-697B17E95E15}' ErrorCode=0x80190193]LOG]!><time="00:37:07.253+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="dtsjob.cpp:4165">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::JobError - URL='https://guc1sccmmp3.genmills.com:443/SMS_MP' ProtType=3]LOG]!><time="00:37:07.253+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="dtsjob.cpp:4168">
+<![LOG[Raising event:
+
+instance of CCM_DataTransferService_BITS_SecureFailure
+{
+	ClientID = "GUID:F8E3FBDF-40CC-4BC5-9D2F-D47FF868A32C";
+	DateTime = "20260405053707.257000+000";
+	HRESULT = "0x80190193";
+	ProcessID = 12484;
+	ServerPath = "https://guc1sccmmp3.genmills.com:443/SMS_MP";
+	ThreadID = 51348;
+};
+]LOG]!><time="00:37:07.257+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="Event.cpp:843">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {4CBC5CA5-5E5E-48D2-9826-697B17E95E15} failed to download source file https://guc1sccmmp3.genmills.com:443/SMS_MP/.sms_pol?%7BC655AE95-82F1-4B2E-BFC6-54503ACBBE31%7D.SHA256:BFC10E48826AD299EE03B15DE055ED056BAB73158CE9771A6C7206D15201EBF2 to destination C:\windows\CCM\Staging\{C655AE95-82F1-4B2E-BFC6-54503ACBBE31}.478.00.tmp with error 0x80190193]LOG]!><time="00:37:07.264+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="51348" file="dtsjob.cpp:7368">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}):CDTSJob::HandleDownloadError - BITS job {4CBC5CA5-5E5E-48D2-9826-697B17E95E15} partially completed 0/1 with error 0x80190193 context 5]LOG]!><time="00:37:07.267+300" date="04-05-2026" component="DataTransferService" context="" type="2" thread="51348" file="dtsjob.cpp:7393">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): state changing from 'DownloadingData' to state 'Error'.]LOG]!><time="00:37:07.267+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="51348" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): state changing from 'Error' to state 'NotifiedComplete'.]LOG]!><time="00:37:07.275+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="5660" file="dtsjob.cpp:1463">
+<![LOG[DTSJob({C572DA36-D7A9-41E6-B5CA-A891BDE872B0}): Job has completed: Status : ERROR (0x80190193), Start time : 04/05/2026 00:37:05, Completion time : 04/05/2026 00:37:07, Elapsed time : 1 seconds]LOG]!><time="00:37:07.276+300" date="04-05-2026" component="DataTransferService" context="" type="1" thread="5660" file="dtsjob.cpp:735">
