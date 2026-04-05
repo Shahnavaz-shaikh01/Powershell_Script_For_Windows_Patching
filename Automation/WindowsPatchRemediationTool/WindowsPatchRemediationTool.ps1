@@ -2,7 +2,7 @@
 #Requires -Version 5.1
 # ==============================================================================
 # Script Name  : WindowsPatchRemediationTool.ps1
-# Version      : 6.0.0
+# Version      : 6.5.0
 # Author       : Shahnavaz Shaikh
 # Last Updated : 30/03/2026
 #
@@ -140,159 +140,101 @@ function Kill-ExcelPackage ($pkg) {
     [System.GC]::Collect(); [System.GC]::WaitForPendingFinalizers()
 }
 
-function Get-WorksheetColumnIndex ($ws, [string]$HeaderName) {
-    if ($null -eq $ws -or $null -eq $ws.Dimension) { return $null }
-    for ($c = 1; $c -le $ws.Dimension.End.Column; $c++) {
-        $header = [string]$ws.Cells[1,$c].Text
-        if ($header.Trim() -eq $HeaderName) { return $c }
-    }
-    return $null
+
+function Set-CellStatusColor ($Cell, [string]$FillHex, [string]$FontHex = "#000000") {
+    if ($null -eq $Cell) { return }
+    $Cell.Style.Fill.PatternType = [OfficeOpenXml.Style.ExcelFillStyle]::Solid
+    $Cell.Style.Fill.BackgroundColor.SetColor([System.Drawing.ColorTranslator]::FromHtml($FillHex))
+    if ($FontHex) { $Cell.Style.Font.Color.SetColor([System.Drawing.ColorTranslator]::FromHtml($FontHex)) }
 }
 
-function Set-ExcelCellColor ($cell, [string]$FillHex, [string]$FontHex = '000000') {
-    if ($null -eq $cell) { return }
-    $cell.Style.Fill.PatternType = [OfficeOpenXml.Style.ExcelFillStyle]::Solid
-    $cell.Style.Fill.BackgroundColor.SetColor([System.Drawing.ColorTranslator]::FromHtml("#$($FillHex.TrimStart('#'))"))
-    $cell.Style.Font.Color.SetColor([System.Drawing.ColorTranslator]::FromHtml("#$($FontHex.TrimStart('#'))"))
-}
-
-function Apply-WorksheetStatusColors ($ws, [switch]$WeeklyMetrics) {
+function Apply-WorksheetStatusColors ($ws) {
     if ($null -eq $ws -or $null -eq $ws.Dimension) { return }
 
-    $valueBasedRules = [ordered]@{
-        'Ctrl Stts Cd' = [ordered]@{
-            'GREEN'  = @('C6EFCE','006100')
-            'RED'    = @('FFC7CE','9C0006')
-            'AMBER'  = @('FFEB9C','9C6500')
-            'YELLOW' = @('FFEB9C','9C6500')
-        }
-        'TS Result' = [ordered]@{
-            'SUCCESS' = @('C6EFCE','006100')
-            'FAILED'  = @('FFC7CE','9C0006')
-            'SKIPPED' = @('FFEB9C','9C6500')
-        }
-        'Ping Status' = [ordered]@{
-            'ONLINE'  = @('C6EFCE','006100')
-            'OFFLINE' = @('D9D9D9','404040')
-        }
-        'Reboot Status' = [ordered]@{
-            'REBOOT PENDING' = @('FCE4D6','9C6500')
-            'HIGH UPTIME'    = @('FCE4D6','9C6500')
-            'NOT PENDING'    = @('C6EFCE','006100')
-        }
+    $headerMap = @{}
+    for ($c = 1; $c -le $ws.Dimension.End.Column; $c++) {
+        $headerText = [string]($ws.Cells[1,$c].Text)
+        if (-not [string]::IsNullOrWhiteSpace($headerText)) { $headerMap[$headerText.Trim()] = $c }
     }
 
-    foreach ($headerName in $valueBasedRules.Keys) {
-        $col = Get-WorksheetColumnIndex -ws $ws -HeaderName $headerName
-        if ($null -eq $col) { continue }
-        for ($r = 2; $r -le $ws.Dimension.End.Row; $r++) {
-            $txt = ([string]($ws.Cells[$r,$col].Text)).Trim().ToUpper()
-            if ([string]::IsNullOrWhiteSpace($txt)) { continue }
-            foreach ($key in $valueBasedRules[$headerName].Keys) {
-                if ($txt -like "*$key*") {
-                    $colors = $valueBasedRules[$headerName][$key]
-                    Set-ExcelCellColor -cell $ws.Cells[$r,$col] -FillHex $colors[0] -FontHex $colors[1]
-                    break
-                }
-            }
-        }
+    $statusRules = @{
+        'Ctrl Stts Cd' = @(
+            @{ Pattern='(?i)green'; Fill='#C6EFCE'; Font='#006100' },
+            @{ Pattern='(?i)red'; Fill='#FFC7CE'; Font='#9C0006' },
+            @{ Pattern='(?i)amber|yellow'; Fill='#FFEB9C'; Font='#9C6500' }
+        )
+        'TS Result' = @(
+            @{ Pattern='(?i)^success$'; Fill='#C6EFCE'; Font='#006100' },
+            @{ Pattern='(?i)^failed$'; Fill='#FFC7CE'; Font='#9C0006' },
+            @{ Pattern='(?i)^skipped$'; Fill='#FFEB9C'; Font='#9C6500' }
+        )
+        'Ping Status' = @(
+            @{ Pattern='(?i)^online$'; Fill='#C6EFCE'; Font='#006100' },
+            @{ Pattern='(?i)^offline$'; Fill='#D9D9D9'; Font='#404040' }
+        )
+        'Reboot Status' = @(
+            @{ Pattern='(?i)pending|high uptime'; Fill='#F4B183'; Font='#7F3000' },
+            @{ Pattern='(?i)not pending'; Fill='#C6EFCE'; Font='#006100' },
+            @{ Pattern='(?i)unknown'; Fill='#D9D9D9'; Font='#404040' }
+        )
     }
 
-    if ($WeeklyMetrics) {
-        $metricRules = [ordered]@{
-            'Online'                            = @('C6EFCE','006100')
-            'Offline'                           = @('D9D9D9','404040')
-            'TS Success'                        = @('C6EFCE','006100')
-            'TS Failed'                         = @('FFC7CE','9C0006')
-            'Skipped (Offline)'                 = @('FFEB9C','9C6500')
-            'Skipped (Prev. Completed)'         = @('D9D9D9','404040')
-            'Ctrl GREEN'                        = @('C6EFCE','006100')
-            'Ctrl RED'                          = @('FFC7CE','9C0006')
-            'Reboot Pending'                    = @('FCE4D6','9C6500')
-            'FULLY RESOLVED (Success + GREEN)'  = @('C6EFCE','006100')
-        }
-        foreach ($headerName in $metricRules.Keys) {
-            $col = Get-WorksheetColumnIndex -ws $ws -HeaderName $headerName
-            if ($null -eq $col) { continue }
-            $colors = $metricRules[$headerName]
-            Set-ExcelCellColor -cell $ws.Cells[1,$col] -FillHex $colors[0] -FontHex $colors[1]
+    foreach ($colName in $statusRules.Keys) {
+        if ($headerMap.ContainsKey($colName)) {
+            $colIndex = [int]$headerMap[$colName]
             for ($r = 2; $r -le $ws.Dimension.End.Row; $r++) {
-                if (-not [string]::IsNullOrWhiteSpace([string]($ws.Cells[$r,$col].Text))) {
-                    Set-ExcelCellColor -cell $ws.Cells[$r,$col] -FillHex $colors[0] -FontHex $colors[1]
+                $cell = $ws.Cells[$r,$colIndex]
+                $valueText = [string]($cell.Text)
+                if ([string]::IsNullOrWhiteSpace($valueText)) { continue }
+                foreach ($rule in $statusRules[$colName]) {
+                    if ($valueText -match $rule.Pattern) {
+                        Set-CellStatusColor -Cell $cell -FillHex $rule.Fill -FontHex $rule.Font
+                        break
+                    }
                 }
             }
         }
     }
 }
 
-function Add-PivotLikeSummaryAndDetails ($FilePath, [array]$CurrentData) {
-    if (!(Test-Path $FilePath) -or @($CurrentData).Count -eq 0) { return }
+function Apply-WeeklyReportColors ($ws) {
+    if ($null -eq $ws -or $null -eq $ws.Dimension) { return }
 
-    $detailMap = [ordered]@{
-        'TS Failed'       = @{ Sheet = 'Detail_TS_Failed';      Rows = @($CurrentData | Where-Object { $_."TS Result" -eq 'Failed' }) }
-        'Ctrl RED'        = @{ Sheet = 'Detail_Ctrl_RED';       Rows = @($CurrentData | Where-Object { $_."Ctrl Stts Cd" -match '(?i)RED' }) }
-        'Reboot Pending'  = @{ Sheet = 'Detail_RebootPending';  Rows = @($CurrentData | Where-Object { $_."Reboot Status" -eq 'Reboot Pending' }) }
-        'Offline'         = @{ Sheet = 'Detail_Offline';        Rows = @($CurrentData | Where-Object { $_."Ping Status" -eq 'Offline' }) }
+    $metricRules = @{
+        'TS Success' = @{ Fill='#C6EFCE'; Font='#006100' }
+        'Ctrl GREEN' = @{ Fill='#C6EFCE'; Font='#006100' }
+        'FULLY RESOLVED (Success + GREEN)' = @{ Fill='#C6EFCE'; Font='#006100' }
+        'TS Failed' = @{ Fill='#FFC7CE'; Font='#9C0006' }
+        'Ctrl RED' = @{ Fill='#FFC7CE'; Font='#9C0006' }
+        'Offline' = @{ Fill='#D9D9D9'; Font='#404040' }
+        'Skipped (Prev. Completed)' = @{ Fill='#D9D9D9'; Font='#404040' }
+        'Reboot Pending' = @{ Fill='#F4B183'; Font='#7F3000' }
+        'Skipped (Offline)' = @{ Fill='#FFEB9C'; Font='#9C6500' }
     }
 
-    $pivotRows = @()
-    foreach ($metric in $detailMap.Keys) {
-        $sheetName = $detailMap[$metric].Sheet
-        $rows = @($detailMap[$metric].Rows)
-        if ($rows.Count -gt 0) {
-            $rows | Export-Excel $FilePath -WorksheetName $sheetName -ClearSheet -BoldTopRow -FreezeTopRow -TableName (($sheetName -replace '[^A-Za-z0-9]','') + 'Tbl') -TableStyle Medium2
-        } else {
-            @([PSCustomObject]@{ Message = "No records for $metric in current run." }) | Export-Excel $FilePath -WorksheetName $sheetName -ClearSheet -BoldTopRow -FreezeTopRow -TableName (($sheetName -replace '[^A-Za-z0-9]','') + 'Tbl') -TableStyle Medium2
-        }
-        $pivotRows += [PSCustomObject]@{ Metric = $metric; Count = $rows.Count; DetailSheet = $sheetName }
+    $headerMap = @{}
+    for ($c = 1; $c -le $ws.Dimension.End.Column; $c++) {
+        $headerText = [string]($ws.Cells[1,$c].Text)
+        if (-not [string]::IsNullOrWhiteSpace($headerText)) { $headerMap[$headerText.Trim()] = $c }
     }
 
-    $pivotRows | Export-Excel $FilePath -WorksheetName 'PivotLike' -ClearSheet -BoldTopRow -FreezeTopRow -TableName 'PivotLikeTbl' -TableStyle Medium9
-
-    $pkg = $null
-    try {
-        $pkg = Open-ExcelPackage $FilePath
-
-        $pivotWs = $pkg.Workbook.Worksheets['PivotLike']
-        if ($pivotWs) {
-            for ($r = 2; $r -le $pivotWs.Dimension.End.Row; $r++) {
-                $countVal = [string]$pivotWs.Cells[$r,2].Value
-                $sheetName = [string]$pivotWs.Cells[$r,3].Value
-                $pivotWs.Cells[$r,2].Formula = "HYPERLINK(""#'$sheetName'!A1"",""$countVal"")"
-                $pivotWs.Cells[$r,2].Style.Font.UnderLine = $true
-                $pivotWs.Cells[$r,2].Style.Font.Color.SetColor([System.Drawing.Color]::Blue)
-            }
-            $pivotWs.Column(3).Hidden = $true
-            $pivotWs.Cells.AutoFitColumns(12, 45)
-        }
-
-        foreach ($sheetName in @('Dashboard','Summary','WeeklyReport')) {
-            $ws = $pkg.Workbook.Worksheets[$sheetName]
-            if ($ws) {
-                if ($sheetName -eq 'WeeklyReport') { Apply-WorksheetStatusColors -ws $ws -WeeklyMetrics }
-                else { Apply-WorksheetStatusColors -ws $ws }
-                $ws.Cells.AutoFitColumns(12,45)
+    foreach ($headerName in $metricRules.Keys) {
+        if ($headerMap.ContainsKey($headerName)) {
+            $colIndex = [int]$headerMap[$headerName]
+            for ($r = 2; $r -le $ws.Dimension.End.Row; $r++) {
+                $cell = $ws.Cells[$r,$colIndex]
+                $valueText = [string]($cell.Text)
+                if (-not [string]::IsNullOrWhiteSpace($valueText)) {
+                    Set-CellStatusColor -Cell $cell -FillHex $metricRules[$headerName].Fill -FontHex $metricRules[$headerName].Font
+                }
             }
         }
-
-        foreach ($entry in $detailMap.GetEnumerator()) {
-            $detailWs = $pkg.Workbook.Worksheets[$entry.Value.Sheet]
-            if ($detailWs) {
-                Apply-WorksheetStatusColors -ws $detailWs
-                $detailWs.Cells.AutoFitColumns(12,45)
-            }
-        }
-
-        $pkg.Save()
-    } catch {
-    } finally {
-        Kill-ExcelPackage $pkg
     }
 }
 
 function Set-WorksheetOrder ($FilePath) {
     if (!(Test-Path $FilePath)) { return }
-    $desired = @("PivotLike","Summary","WeeklyReport","Download Dataset from Tableau","Dashboard")
+    $desired = @("Summary","WeeklyReport","Download Dataset from Tableau","Dashboard")
     Start-Sleep -Milliseconds 250
     $p = $null
     try {
@@ -503,7 +445,7 @@ while ($true) {
     $tzObj    = try { Get-WindowsTimeZone $global:TargetTZ } catch { [System.TimeZoneInfo]::Local }
     $tzAbbrev = Get-TZAbbrev $tzObj.Id
 
-    Write-Host "=== Windows Patch Remediation Tool v4.6.0 ===" -ForegroundColor Cyan
+    Write-Host "=== Windows Patch Remediation Tool v6.5.0 ===" -ForegroundColor Cyan
     Write-Host ""
     if ($global:LastError) { Write-Host "  [!] LAST ERROR: $global:LastError" -ForegroundColor Red; Write-Host "" }
 
@@ -556,30 +498,7 @@ while ($true) {
                 }
                 if ($mappedControls) {
                     if ($mapTier -ne "T1-Exact") { Write-Host "    [~] $hostname mapped via $mapTier" -ForegroundColor Yellow }
-
-                    # Exclude server-related controls using ControlMapping details
-                    $mappedControls = @(
-                        $mappedControls | Where-Object {
-                            -not (
-                                ([string]$_."Control Description" -match '(?i)\bservers?\b') -or
-                                ([string]$_."Control Name" -match '(?i)\bservers?\b')
-                            )
-                        }
-                    )
-
-                    if (@($mappedControls).Count -eq 0) {
-                        Write-Host "    [i] $hostname excluded -- mapped control is server-related" -ForegroundColor DarkGray
-                    }
-                    else {
-                        foreach ($m in $mappedControls) {
-                            $output += [PSCustomObject]@{
-                                Incident    = $r.Number
-                                Hostname    = $hostname
-                                Description = "$($m.'Control Description') ($($m.'Control Name'))"
-                                ControlName = $m."Control Name"
-                            }
-                        }
-                    }
+                    foreach ($m in $mappedControls) { $output += [PSCustomObject]@{ Incident=$r.Number; Hostname=$hostname; Description="$($m.'Control Description') ($($m.'Control Name'))"; ControlName=$m."Control Name" } }
                 } elseif ($hostname) {
                     Write-Host "    [!] $hostname -- no mapping for: $desc" -ForegroundColor Red
                     $output += [PSCustomObject]@{ Incident=$r.Number; Hostname=$hostname; Description=$desc; ControlName=$null }
@@ -587,11 +506,11 @@ while ($true) {
             }
             if (@($output).Count -eq 0) { Write-Host "  No hostnames extracted." -ForegroundColor Yellow }
             else {
-                $output | Sort-Object Hostname -Unique | Export-Excel $global:HostnameFile -WorksheetName Hostnames -AutoSize -ClearSheet -TableName "HostnamesTbl" -TableStyle Medium2
+                $output | Sort-Object Hostname -Unique | Export-Excel $global:HostnameFile -WorksheetName Hostnames -AutoSize -ClearSheet -BoldTopRow -FreezeTopRow -TableName "HostnamesTbl" -TableStyle Medium2
                 Write-Host "  Extracted $(@($output).Count) records." -ForegroundColor Green
                 $uniqueControls = @($output | Where-Object { $_.ControlName } | Select-Object -ExpandProperty ControlName -Unique | Sort-Object)
                 if ($uniqueControls.Count -gt 0 -and (Test-Path $global:MasterDashboard)) {
-                    try { $uniqueControls | ForEach-Object { [PSCustomObject]@{ "Control Name" = $_ } } | Export-Excel $global:MasterDashboard -WorksheetName "Download Dataset from Tableau" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DatasetChecklistTbl" -TableStyle Medium2 } catch {}
+                    try { $uniqueControls | ForEach-Object { [PSCustomObject]@{ "Control Name" = $_ } } | Export-Excel $global:MasterDashboard -WorksheetName "Download Dataset from Tableau" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DownloadDatasetTbl" -TableStyle Medium2 } catch {}
                 }
             }
             Write-Host "  [OK] Stage 1 complete." -ForegroundColor Green; $RanSomething = $true
@@ -613,7 +532,7 @@ while ($true) {
                 if ($alive) { Write-Host "[Online]" -ForegroundColor Green; $PS = "Online" } else { Write-Host "[Offline]" -ForegroundColor DarkGray; $PS = "Offline" }
                 $pingResults += [PSCustomObject]@{ Incident=$h.Incident; Hostname=$h.Hostname; ControlName=$h.ControlName; PingStatus=$PS }
             }
-            $pingResults | Export-Excel $global:PingFile -WorksheetName PingResults -AutoSize -ClearSheet -TableName "PingResultsTbl" -TableStyle Medium2
+            $pingResults | Export-Excel $global:PingFile -WorksheetName PingResults -AutoSize -ClearSheet -BoldTopRow -FreezeTopRow -TableName "PingResultsTbl" -TableStyle Medium2
             $on = @($pingResults | Where-Object { $_.PingStatus -eq "Online" }).Count; $off = @($pingResults | Where-Object { $_.PingStatus -eq "Offline" }).Count
             Write-Host "  Done. Online: $on  Offline: $off" -ForegroundColor Green
             Write-Host "  [OK] Stage 2 complete." -ForegroundColor Green; $RanSomething = $true
@@ -705,7 +624,7 @@ while ($true) {
                 while (Test-FileLock $global:MasterDashboard) { Read-Host "  [!] Dashboard open in Excel. Close it and press Enter." }
                 if (Test-Path $global:MasterDashboard) { Copy-Item $global:MasterDashboard "$global:BackupPath\Master_Dashboard_Backup_$(Get-Date -Format 'yyyyMMdd_HHmmss').xlsx" -Force; Maintain-Backups }
                 $master | Sort-Object "Run Cycle" -Descending | Export-Excel $global:MasterDashboard -WorksheetName "Dashboard" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DashboardTbl" -TableStyle Medium2
-                $pkg=$null; try { $pkg=Open-ExcelPackage $global:MasterDashboard; $ws=$pkg.Workbook.Worksheets["Dashboard"]; if($ws){$ws.Cells.AutoFitColumns(12,50); Apply-WorksheetStatusColors -ws $ws}; $pkg.Save() } catch {} finally { Kill-ExcelPackage $pkg }
+                $pkg=$null; try { $pkg=Open-ExcelPackage $global:MasterDashboard; $ws=$pkg.Workbook.Worksheets["Dashboard"]; if($ws){$ws.Cells.AutoFitColumns(12,50); $ws.Cells[$ws.Dimension.Address].Style.WrapText=$true; Apply-WorksheetStatusColors $ws}; $pkg.Save() } catch {} finally { Kill-ExcelPackage $pkg }
                 Set-WorksheetOrder $global:MasterDashboard
             }
             Write-Host "  [OK] Stage 3 complete." -ForegroundColor Green; $RanSomething = $true
@@ -741,9 +660,14 @@ while ($true) {
             } catch {}
         }
         # Control Status Refresh
-        $RefreshCycle = if ($choice -eq "6") { $null } else { $RunCycle }
+        $RefreshCycle = $null
+        if ($choice -eq "6") {
+            $RefreshCycle = $master | Where-Object { $_."Run Cycle" } | Sort-Object "Run Cycle" -Descending | Select-Object -First 1 -ExpandProperty "Run Cycle"
+        } else {
+            $RefreshCycle = $RunCycle
+        }
         $DatasetCache = @{}
-        $currentRows = if ($null -eq $RefreshCycle) { $master | Where-Object { $_."Hostname" } } else { $master | Where-Object { $_."Run Cycle" -eq $RefreshCycle } }
+        $currentRows = $master | Where-Object { $_."Run Cycle" -eq $RefreshCycle }
         foreach ($row in $currentRows) {
             $masterHost = ([string]$row.Hostname).Trim().ToUpper(); if ([string]::IsNullOrWhiteSpace($masterHost)) { continue }
             $controlName = $row."Control Name"; if (-not $controlName) { continue }
@@ -781,11 +705,23 @@ while ($true) {
         $master | Sort-Object "Run Cycle" -Descending | Export-Excel $global:MasterDashboard -WorksheetName "Dashboard" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DashboardTbl" -TableStyle Medium2
         $pkg=$null
         try { $pkg=Open-ExcelPackage $global:MasterDashboard; $ws=$pkg.Workbook.Worksheets["Dashboard"]
-            if ($ws) { $ws.Cells.AutoFitColumns(12,50); for($r=2;$r -le $ws.Dimension.End.Row;$r++){$ws.Row($r).Height=15;$ws.Row($r).CustomHeight=$true}; $ws.Cells[$ws.Dimension.Address].Style.WrapText=$true; Apply-WorksheetStatusColors -ws $ws; $pkg.Save() }
+            if ($ws) {
+                $ws.Cells.AutoFitColumns(12,50)
+                for($r=2;$r -le $ws.Dimension.End.Row;$r++) { $ws.Row($r).Height=15; $ws.Row($r).CustomHeight=$true }
+                $ws.Cells[$ws.Dimension.Address].Style.WrapText=$true
+                Apply-WorksheetStatusColors $ws
+            }
+            $pkg.Save()
         } catch { Write-Warning "Formatting failed: $_" } finally { Kill-ExcelPackage $pkg }
         if ($choice -in @("3","4")) { Remove-Item $TempPath -Recurse -ErrorAction SilentlyContinue }
-        $ctrlsInMaster = @($master | Where-Object { $_."Control Name" } | Select-Object -ExpandProperty "Control Name" -Unique | Sort-Object)
-        if ($ctrlsInMaster.Count -gt 0) { try { $ctrlsInMaster | ForEach-Object { [PSCustomObject]@{ "Control Name"=$_ } } | Export-Excel $global:MasterDashboard -WorksheetName "Download Dataset from Tableau" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DatasetChecklistTbl" -TableStyle Medium2 } catch {} }
+        $latestRunCycleForList = $master | Where-Object { $_."Run Cycle" } | Sort-Object "Run Cycle" -Descending | Select-Object -First 1 -ExpandProperty "Run Cycle"
+        $ctrlsInMaster = @(
+            $master |
+            Where-Object { $_."Run Cycle" -eq $latestRunCycleForList -and $_."Control Name" } |
+            Select-Object -ExpandProperty "Control Name" -Unique |
+            Sort-Object
+        )
+        if ($ctrlsInMaster.Count -gt 0) { try { $ctrlsInMaster | ForEach-Object { [PSCustomObject]@{ "Control Name"=$_ } } | Export-Excel $global:MasterDashboard -WorksheetName "Download Dataset from Tableau" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "DownloadDatasetTbl" -TableStyle Medium2 } catch {} }
         Set-WorksheetOrder $global:MasterDashboard
         Write-Host "  [OK] Stage 5 complete." -ForegroundColor Green; $RanSomething = $true
     }
@@ -822,8 +758,8 @@ while ($true) {
             }
             $existingRep = Import-Excel $global:MasterDashboard -WorksheetName "WeeklyReport" -ErrorAction SilentlyContinue
             $finalRep = if (@($existingRep).Count -gt 0) { @($Report)+@($existingRep) } else { @($Report) }
-            $finalRep | Export-Excel $global:MasterDashboard -WorksheetName "WeeklyReport" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "WeeklyReportTbl" -TableStyle Medium9
-            $pkg=$null; try { $pkg=Open-ExcelPackage $global:MasterDashboard; $ws=$pkg.Workbook.Worksheets["WeeklyReport"]; if($ws){$ws.Cells.AutoFitColumns(15,45); Apply-WorksheetStatusColors -ws $ws -WeeklyMetrics; $pkg.Save()} } catch {} finally { Kill-ExcelPackage $pkg }
+            $finalRep | Export-Excel $global:MasterDashboard -WorksheetName "WeeklyReport" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "WeeklyReportTbl" -TableStyle Medium2
+            $pkg=$null; try { $pkg=Open-ExcelPackage $global:MasterDashboard; $ws=$pkg.Workbook.Worksheets["WeeklyReport"]; if($ws){$ws.Cells.AutoFitColumns(15,45); Apply-WeeklyReportColors $ws}; $pkg.Save() } catch {} finally { Kill-ExcelPackage $pkg }
 
             # Summary sheet
             try {
@@ -835,11 +771,17 @@ while ($true) {
                     } | Sort-Object "Control Name","Hostname"
                     if (@($summaryRows).Count -gt 0) {
                         $summaryRows | Export-Excel $global:MasterDashboard -WorksheetName "Summary" -ClearSheet -BoldTopRow -FreezeTopRow -TableName "SummaryTbl" -TableStyle Medium2
+                        $sumPkg=$null
+                        try {
+                            $sumPkg=Open-ExcelPackage $global:MasterDashboard
+                            $sumWs=$sumPkg.Workbook.Worksheets["Summary"]
+                            if($sumWs){$sumWs.Cells.AutoFitColumns(12,45); Apply-WorksheetStatusColors $sumWs}
+                            $sumPkg.Save()
+                        } catch {} finally { Kill-ExcelPackage $sumPkg }
                     }
                 }
             } catch { Write-ErrorLog "Summary rebuild failed: $($_.Exception.Message)" }
 
-            Add-PivotLikeSummaryAndDetails -FilePath $global:MasterDashboard -CurrentData $currentData
             Set-WorksheetOrder $global:MasterDashboard
             Write-Host "  Weekly Report updated. Resolved: $resolvedAndGreen / $totalIncidents" -ForegroundColor Green
             Write-Host "  [OK] Stage 6 complete." -ForegroundColor Green; $RanSomething = $true
