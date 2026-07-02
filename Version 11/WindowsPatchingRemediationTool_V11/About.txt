@@ -1,0 +1,9 @@
+This version focuses on two improvements to make run tracking clearer and history easier to follow.
+
+Added a "Captured On" column to Green History
+Green History now records a timestamp every time it is updated. Earlier, running Option 6 (Refresh) on its own did not create a new entry, so there was no way to tell when a refresh happened. Now, each time Option 6 or a Full Run saves the dashboard, Green History adds a fresh dated snapshot instead of overwriting the old one. This means you can see how the green status of the same hosts changed over time, and any remarks (Action Taken / Closure Remark) carry forward automatically into every new snapshot.
+
+Timezone-based Run Cycle ID (set from Option 9 helper)
+The Run Cycle ID is now created using the timezone chosen in the Option 9 helper menu, not the computer's own clock. If you set the timezone to IST, the Run Cycle ID uses IST time; if you later switch it to CST, the next run uses CST time. The change takes effect immediately, without restarting the tool. The "Captured On" timestamp in Green History follows the same timezone, so both stay consistent.
+
+Note: Option 6 (Refresh) reuses the existing Run Cycle ID rather than creating a new one, and marks those rows as "Refresh only (base: ...)". So the ID shows the timezone the run was originally created in, while "Captured On" shows the actual date and time of each refresh.

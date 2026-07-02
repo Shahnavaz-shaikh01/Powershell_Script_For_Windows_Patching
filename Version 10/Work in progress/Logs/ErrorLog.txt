@@ -1,0 +1,12 @@
+[2026-06-29 09:49:49] Green Summary / Green History rebuild failed: Cannot overwrite variable Host because it is read-only or constant.
+[2026-06-29 10:06:22] Green Summary / Green History rebuild failed: Cannot overwrite variable Host because it is read-only or constant.
+[2026-06-29 10:20:17] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 10:29:47] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 10:39:56] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 10:44:30] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 10:51:02] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 11:00:58] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 11:21:47] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 11:25:47] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 11:43:11] Green Summary / Green History rebuild failed: Argument types do not match
+[2026-06-29 11:59:11] Green Summary / Green History rebuild failed: Argument types do not match

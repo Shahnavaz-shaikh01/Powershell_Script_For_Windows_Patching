@@ -1,0 +1,33 @@
+SUBJECT:
+Action Required: Security Updates Needed for Your System ([Manufacturer and Model])
+
+----------------------------------------------------------------
+
+Hi [User's Name],
+
+Our security team has identified that your system ([Manufacturer and Model]) is
+missing critical security patches.
+
+Failure to install these updates can leave your system vulnerable to cyber-attacks.
+
+ACTION REQUIRED:
+Please restart your computer at your earliest convenience.
+
+To do so:
+  1. Click the Start menu (Windows icon in the bottom-left corner)
+  2. Click the Power button
+  3. Select Restart
+
+Please reply to this message once you have completed the restart.
+
+Regards,
+[Your Name]
+SolveIT Analyst 
+
+
+----------------------------------------------------------------
+PLACEHOLDERS TO FILL IN BEFORE SENDING:
+  [User's Name]          -> Full name of the end user
+  [Manufacturer and Model] -> e.g. Dell Latitude 5540, HP EliteBook 840
+  [Your Name]            -> Your name
+  [Your Team]            -> e.g. SolveIT Analyst

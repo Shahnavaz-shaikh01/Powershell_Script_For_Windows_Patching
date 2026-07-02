@@ -1,0 +1,9 @@
+This version is considered as 10 and much stable one which is working fine with the Green Summary and History. Functionality 
+
+Created on 01/0/2026
+
+Further Enhancements 
+
+1. Add a capture on coloumn for green history 
+2. Check if the runcycle ID Time zone can be changed using the helper function in option 9 
+3. Break the script into modules
