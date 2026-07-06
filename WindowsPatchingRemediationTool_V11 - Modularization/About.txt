@@ -1,0 +1,108 @@
+This is a modularized version and in the next step need to work on 
+
+1. When ran the single host via option 5 it is updating the masterdashboard however it not taking the Control Name, which is not updating the Ctrl Stts Cd. We Should fix this so even if we running the hostname seprately and its available in the incident, hostname or in ping files whichever is easy to refer. 
+
+2. Go through the messages which is refelecting the state check the currnt verbitms and do a dry run where each scenario will be covered thoruoughly it would be a test to identify if there will be any false positives in future or if the terminal output is showing something else and the Execution Status and Control Status Summary is showing something else. I want this test to do multiple checks for making the file to be single source of truth and no false positive, the results shown it shuld be the actual reason or state 
+
+
+Go through the PowerShell tool carefully and audit all message/state logic related to patch execution outcomes.
+Goal: Make the dashboard a single source of truth with no false positives. I want to verify that TS Result, Execution Status, Control Status Summary, Terminal Output, TS Summary, Weekly Report counts, and any related status colors all reflect the actual machine state and actual reason.
+Scope: Review all logic that sets, derives, formats, summarizes, or interprets these fields:
+	• TS Result
+	• Execution Status
+	• Control Status Summary
+	• Terminal Output
+	• TS Summary / Work Notes
+	• Reboot Status
+	• Ctrl Stts Cd
+	• Weekly Report rollups
+	• Any color/status mappings that depend on exact text values
+Files to review:
+	• Main script:
+		○ WindowsPatchRemediationTool.ps1
+	• Core files:
+		○ Scripts\Modules\Core.Config.ps1
+		○ Scripts\Modules\Core.Common.ps1
+		○ Scripts\Modules\Core.Excel.ps1
+		○ Scripts\Modules\Core.Time.ps1
+	• Helper files:
+		○ Scripts\Modules\Helper.GreenReporting.ps1
+		○ Scripts\Modules\Helper.Menu.ps1
+	• Stage files:
+		○ Scripts\Modules\Stage.ExtractHostnames.ps1
+		○ Scripts\Modules\Stage.PingHosts.ps1
+		○ Scripts\Modules\Stage.TSExecution.ps1
+		○ Scripts\Modules\Stage.RefreshControlStatus.ps1
+		○ Scripts\Modules\Stage.SaveDashboard.ps1
+		○ Scripts\Modules\Stage.WeeklyReport.ps1
+		○ Scripts\Modules\Stage.BackupRestore.ps1
+Important: Do not change the code first. First do a dry-run audit of the current logic exactly as it exists.
+What I want you to do:
+	1. Find every place in the code where these values are:
+		○ assigned
+		○ updated
+		○ interpreted
+		○ summarized
+		○ color coded
+		○ counted in reports
+	2. Build a full scenario matrix covering all realistic outcomes, including at minimum:
+		○ successful TS run
+		○ WinRM/connectivity failure
+		○ session opened but script incomplete
+		○ missing expected terminal markers
+		○ software distribution cleanup failure
+		○ Windows Update service re-enable failure
+		○ offline host
+		○ skipped because already completed in previous run
+		○ manual action required
+		○ missing Tableau dataset file
+		○ dataset row not found
+		○ hostname blank
+		○ control name blank
+		○ control status blank
+		○ GREEN / RED / AMBER / other control states
+		○ any path where one field says success but another field could imply failure
+		○ any path where terminal output and displayed state may disagree
+		○ any path where report counts may not match the raw row state
+	3. For each scenario, do a dry run and show:
+		○ trigger condition
+		○ input state
+		○ expected TS Result
+		○ expected Execution Status
+		○ expected Control Status Summary
+		○ expected TS Summary
+		○ expected Weekly Report impact
+		○ whether the current logic is correct
+		○ risk of false positive
+		○ risk of false negative
+		○ exact reason for concern, if any
+	4. Specifically test for contradictions such as:
+		○ Terminal Output suggests failure but TS Result shows Success
+		○ Control Status Summary suggests missing or blank status but reporting logic treats it as resolved
+		○ Execution Status wording is too generic and hides the real reason
+		○ exact string matching could fail if terminal wording changes slightly
+		○ reused/cached results could misrepresent the real state
+		○ skipped/manual action paths could be counted incorrectly later
+	5. Identify any fragile logic based on exact text matching and tell me:
+		○ what wording change in terminal output would break it
+		○ what false result it could cause
+		○ how severe that risk is
+	6. At the end, give me:
+		○ a list of all current verbatims/messages used for these states
+		○ all high-risk false positive scenarios
+		○ all high-risk false negative scenarios
+		○ all mismatch scenarios between raw output and displayed result
+		○ exact recommendations to improve message accuracy without changing the overall business logic unless absolutely required
+Output format: A. File-by-file findings B. Scenario matrix C. False positive / false negative risks D. Message/verbatim review E. Safe improvement recommendations F. Priority order of fixes
+Rules:
+	• Be strict and skeptical
+	• Assume the dashboard must be the final source of truth
+	• Prefer actual reason/state over friendly wording
+	• Do not rewrite code yet unless I explicitly ask
+	• If a message is ambiguous, call it out
+	• If a status can be misunderstood by support/operations, call it out
+	• If exact string matching is brittle, call it out clearly
+
+
+
+3. Create a self explanatory document of each file what it contains, what logic or functions it have, what will happen if changes made recelessly, how to debug this file should be so detailed like a handbook 
