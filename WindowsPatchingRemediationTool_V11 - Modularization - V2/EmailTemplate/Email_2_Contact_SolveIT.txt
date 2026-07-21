@@ -1,0 +1,31 @@
+SUBJECT:
+Action Required: Security Updates Needed for Your System ([Manufacturer and Model])
+
+----------------------------------------------------------------
+
+Hi [User's Name],
+
+Unfortunately, restarting your computer did not resolve the issue and further
+troubleshooting will need to be performed.
+
+ACTION REQUIRED:
+At your earliest convenience, please contact solveIT using any of the contact
+methods on go/solveIT or visit a solveIT desk.
+
+Our team will assist you in getting your system fully updated and compliant.
+
+Regards,
+[Your Name]
+SolveIT Analyst
+
+----------------------------------------------------------------
+PLACEHOLDERS TO FILL IN BEFORE SENDING:
+  [User's Name]          -> Full name of the end user
+  [Manufacturer and Model] -> e.g. Dell Latitude 5540, HP EliteBook 840
+  [Your Name]            -> Your name
+  [Your Team]            -> e.g. SolveIT Analyst
+
+WHEN TO USE THIS TEMPLATE:
+  Send this only after Email 1 has been sent and the user has either:
+  - Restarted but patches are still not showing as installed after 24-48 hours
+  - Not responded within the agreed follow-up window (24 Hours)
